@@ -249,3 +249,13 @@ h1[id="-news"] + ul {
   padding-right: 1rem;
 }
 </style>
+
+
+<style>
+.paper-box-image img[src="images/CSUR.png"] {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 7268 / 4145;
+  object-fit: contain;
+}
+</style>
