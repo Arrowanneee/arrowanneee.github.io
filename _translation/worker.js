@@ -17,6 +17,73 @@ function collect(node, sources, translating = false) {
   }
 }
 
+function getSections(document) {
+  const sections = new Map([['profile', new Set()]]);
+  function visit(node) {
+    const classes = node.attrs?.find(attr => attr.name === 'class')?.value.split(/\s+/) ?? [];
+    if (classes.includes('profile_box') || classes.includes('masthead__menu')) {
+      collect(node, sections.get('profile'), true);
+      return;
+    }
+    if (classes.includes('page__content')) {
+      let sources = sections.get('profile');
+      let section = 0;
+      for (const child of node.childNodes) {
+        if (child.tagName === 'h1') {
+          sources = new Set();
+          sections.set(String(++section), sources);
+        }
+        collect(child, sources, true);
+      }
+      return;
+    }
+    for (const child of node.childNodes ?? []) visit(child);
+  }
+  visit(document);
+  return sections;
+}
+
+async function translateSection(sources, key, batchSize = 30) {
+  const entries = [...sources];
+  const batches = [];
+  for (let index = 0; index < entries.length; index += batchSize) {
+    batches.push(entries.slice(index, index + batchSize));
+  }
+  const translated = await Promise.all(batches.map(async batch => {
+    try {
+      return await translate(batch, key);
+    } catch (error) {
+      if (!/^qwen-(?:incomplete|missing-entry|invalid-json|http-(?:429|5\d\d))$/.test(error.message)) throw error;
+      return translate(batch, key);
+    }
+  }));
+  return Object.fromEntries(translated.flat());
+}
+
+function streamSections(sections, key) {
+  const encoder = new TextEncoder();
+  let cancelled = false;
+  return new ReadableStream({
+    async start(controller) {
+      const entries = [...sections];
+      // Keep Profile and News at the front of the upstream request queue.
+      const requests = entries.map(([section, sources]) =>
+        translateSection(sources, key, section === '1' ? 18 : 30).then(
+          translations => ({ section, translations }),
+          error => ({ section, failed: true, code: errorCode(error) })
+        )
+      );
+      for (const request of requests) {
+        const result = await request;
+        if (cancelled) return;
+        controller.enqueue(encoder.encode(JSON.stringify(result) + '\n'));
+      }
+      controller.close();
+    },
+    cancel() { cancelled = true; }
+  });
+}
+
 async function translate(sources, key) {
   const items = sources.map((text, index) => ({ id: String(index), text }));
   const response = await fetch(qwen.base_url + '/chat/completions', {
@@ -39,13 +106,24 @@ async function translate(sources, key) {
   if (!response.ok) throw new Error('qwen-http-' + response.status);
   const { choices } = await response.json();
   if (choices?.[0]?.finish_reason !== 'stop') throw new Error('qwen-incomplete');
-  const entries = JSON.parse(choices[0].message.content).translations;
-  const translations = new Map(entries.map(({ id, text }) => [id, text]));
+  let entries;
+  try {
+    entries = JSON.parse(choices[0].message.content).translations;
+    if (!Array.isArray(entries)) throw new Error('Missing translations array');
+  } catch {
+    throw new Error('qwen-invalid-json');
+  }
+  const translations = new Map(entries.map(({ id, text }) => [String(id), text]));
   return sources.map((source, index) => {
     const value = translations.get(String(index));
     if (typeof value !== 'string' || !value.trim()) throw new Error('qwen-missing-entry');
     return [source, value.trim()];
   });
+}
+
+function errorCode(error) {
+  return /^(?:qwen-http-\d{3}|qwen-incomplete|qwen-missing-entry|qwen-invalid-json|qwen-network|missing-secret|homepage-network|homepage-http-\d{3}|homepage-fragment-count-\d+)$/.test(error.message)
+    ? error.message : 'translation-unavailable';
 }
 
 export default {
@@ -68,21 +146,20 @@ export default {
         throw new Error('homepage-network');
       });
       if (!page.ok) throw new Error('homepage-http-' + page.status);
+      const document = parse(await page.text());
       const sources = new Set();
-      collect(parse(await page.text()), sources);
+      collect(document, sources);
       if (sources.size === 0 || sources.size > 300) throw new Error('homepage-fragment-count-' + sources.size);
 
-      const batches = [];
-      const entries = [...sources];
-      for (let index = 0; index < entries.length; index += 30) {
-        batches.push(entries.slice(index, index + 30));
+      if (new URL(request.url).searchParams.get('format') === 'sections') {
+        return new Response(streamSections(getSections(document), env.DASHSCOPE_API_KEY), {
+          headers: { ...headers, 'Content-Type': 'application/x-ndjson; charset=utf-8' }
+        });
       }
-      const translated = await Promise.all(batches.map(batch => translate(batch, env.DASHSCOPE_API_KEY)));
-      return Response.json(Object.fromEntries(translated.flat()), { headers });
+      const translated = await translateSection(sources, env.DASHSCOPE_API_KEY);
+      return Response.json(translated, { headers });
     } catch (error) {
-      const code = /^(?:qwen-http-\d{3}|qwen-incomplete|qwen-missing-entry|qwen-network|missing-secret|homepage-network|homepage-http-\d{3}|homepage-fragment-count-\d+)$/.test(error.message)
-        ? error.message : 'translation-unavailable';
-      return new Response(null, { status: 502, headers: { ...headers, 'X-Translation-Status': code } });
+      return new Response(null, { status: 502, headers: { ...headers, 'X-Translation-Status': errorCode(error) } });
     }
   }
 };

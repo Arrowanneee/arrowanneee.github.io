@@ -141,7 +141,7 @@ This study examines how creative coders reflect while working with LLMs and iden
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM CSUR</div><img src='images/CSUR.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge">ACM CSUR</div><img src='images/CSUR.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Towards AI-Architecture Liberty: A Comprehensive Survey on Design and Generation of Virtual Architecture by Deep Learning**
@@ -154,7 +154,7 @@ This survey maps deep-learning methods for generating virtual architecture and c
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ISEA 2024</div><img src='images/ISEA24.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge">ISEA 2024</div><img src='images/ISEA24.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
 **PoEmotion: Generative Calligraphy Visualizing Emotion in Poems**
@@ -168,7 +168,7 @@ PoEmotion maps emotions detected in poems to generated Chinese calligraphy strok
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICMI 2022</div><img src='images/ICMI22.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge">ICMI 2022</div><img src='images/ICMI22.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
 **Decentralized, not Dehumanized in the Metaverse: Bringing Utility to NFTs through Multimodal Interaction**
@@ -245,15 +245,5 @@ h1[id="-news"] + ul {
   max-height: 128px;
   overflow-y: auto;
   padding-right: 1rem;
-}
-</style>
-
-
-<style>
-.paper-box-image img[src="images/CSUR.png"] {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 7268 / 4145;
-  object-fit: contain;
 }
 </style>

@@ -63,6 +63,16 @@
         }
     }
     
+    .paper-box-image--full-width {
+        > div { width: 100%; }
+
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+    }
+
     .paper-box-text{
         max-width: 100%;
         order: 1;
