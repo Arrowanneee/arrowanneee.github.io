@@ -1,5 +1,7 @@
 ---
 permalink: /
+home_language_switch: true
+lang: en
 title: ""
 excerpt: ""
 author_profile: true
