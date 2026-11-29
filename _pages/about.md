@@ -20,7 +20,7 @@ redirect_from:
 I am a Ph.D. candidate in Human-Computer Interaction (HCI) field across AI, cognition, and design, at the Hong Kong University of Science and Technology, under the supervision of professor [Pan Hui](https://panhui.people.ust.hk/publications.html) and [David Yip](https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/YIP-DavidKeiMan/daveyip). 
 
 My research focuses on human-AI collaboration, AI-supported creativity, always inspired by my interdisciplinary design background. I investigate how AI systems can interpret evolving human intent and how interaction design can enable people to steer AI reasoning and generation. My research work has published in venues such as ACM CSUR/DIS/CSCW/MM/IUI/ICMI. <!-- My art and design work has been featured in exhibitions such as Chinese CHI, the NTU Art Exhibition, the Johan Verbeke International Exhibition. -->
-I currently work in Hong Kong and Guangzhou ([MC2 lab](https://mc2-lab-hkust.netlify.app/)). My research experience are as follows:
+I currently work in Hong Kong and Guangzhou ([MC2 lab](https://mc2-lab-hkust.netlify.app/)). 
 
 
 # 🔥 News
@@ -194,8 +194,6 @@ This Blue Sky paper proposes using people’s actions as inputs to generative NF
 - [VR PreM+: An Immersive Pre-learning Branching Visualization System for Museum Tours](https://doi.org/10.1145/3629606.3629643) · Z. Gao, X. Li, C. Liu, X. Wang, **A. Wang**, L. Yang, Y. Wang, P. Hui, T. Braud · Chinese CHI 2023
 - [Bridging Curatorial Intent and Visiting Experience: Using AR Guidance as a Storytelling Tool](https://doi.org/10.1145/3574131.3574438) · Z. Gao, **A. Wang**, P. Hui, T. Braud · SIGGRAPH VRCAI 2022 · *Co-first authors*
 - [Urban Cultural Inheritance: GANs Assisted Street Façade Design in VR Based on Hakka Settlements]([https://doi.org/10.52842/conf.caadria.2023.1.473](https://papers.cumincad.org/cgi-bin/works/paper/caadria2023_384)) · J. Dong, Q. Jiang, **A. Wang**, Y. Wang · CAADRIA 2023
-
-</div>
 
 
 
