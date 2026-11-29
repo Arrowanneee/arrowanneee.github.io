@@ -182,10 +182,10 @@ This Blue Sky paper proposes using people’s actions as inputs to generative NF
 </div>
 
 <div markdown="1" style="font-size: 0.85em; line-height: 1.5;">
-  
-<div markdown="1" style="font-size: 0.85em; line-height: 1.5;">
 
 ## Earlier publications
+
+</div>
 
 - [Envisioning A Hyper-Learning System in the Age of Metaverse](https://doi.org/10.1145/3574131.3574427) · **A. Wang**, Z. Gao, Z. Wang, P. Hui, T. Braud · SIGGRAPH VRCAI 2022
 - [Interspaces Between Nature and the City](https://doi.org/10.1145/3565698.3587395) · Z. Bai, Y. Wang, J. Guo, **A. Wang**, et al. · Chinese CHI 2022
@@ -196,6 +196,7 @@ This Blue Sky paper proposes using people’s actions as inputs to generative NF
 - [Urban Cultural Inheritance: GANs Assisted Street Façade Design in VR Based on Hakka Settlements]([https://doi.org/10.52842/conf.caadria.2023.1.473](https://papers.cumincad.org/cgi-bin/works/paper/caadria2023_384)) · J. Dong, Q. Jiang, **A. Wang**, Y. Wang · CAADRIA 2023
 
 </div>
+
 
 
 # 🌟 Honors and Awards
