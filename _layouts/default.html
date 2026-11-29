@@ -3,7 +3,7 @@ layout: compress
 ---
 
 <!doctype html>
-<html lang="{{ page.lang | default: site.locale | default: 'en' | replace: '_', '-' | escape }}" class="no-js">
+<html lang="en" class="no-js">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
@@ -29,6 +29,9 @@ layout: compress
     </div>
 
     {% include scripts.html %}
+    {% if page.permalink == '/' %}
+      <script defer src="{{ '/assets/js/home-language.js' | relative_url }}"></script>
+    {% endif %}
 
   </body>
 </html>

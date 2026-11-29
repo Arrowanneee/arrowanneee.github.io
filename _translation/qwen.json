@@ -1,0 +1,6 @@
+{
+  "provider": "aliyun",
+  "base_url": "https://llm-b8m4fst74d255k5e.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "model": "qwen3.8-flash",
+  "disable_thinking": true
+}

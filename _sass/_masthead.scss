@@ -62,3 +62,45 @@
 }
 
 
+
+.masthead__inner-wrap:has(.home-language-switch) {
+  display: flex;
+  align-items: center;
+
+  .masthead__menu {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+.home-language-switch {
+  position: relative;
+  display: flex;
+  gap: .25rem;
+  margin-inline-start: .75rem;
+  white-space: nowrap;
+
+  button {
+    padding: .25rem .4rem;
+    border: 0;
+    border-radius: .25rem;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+
+    &[aria-pressed="true"] {
+      background: #eef1f4;
+    }
+  }
+}
+
+.home-language-status:not(:empty) {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  padding: .25rem .5rem;
+  background: white;
+  border: 1px solid $border-color;
+  font-size: .8rem;
+}

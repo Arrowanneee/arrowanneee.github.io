@@ -8,6 +8,8 @@
 # Site Settings
 title                    : "Anqi Wang (王安芑) - personal page"
 description              : "Ph.D. candidate at Division of Emerging Interdisciplinary Area, Hong Kong University of Science and Technology."
+# HTTPS URL of the live homepage translation Worker.
+translation_endpoint     : "https://arrowanneee-homepage-translation.homepage-translation.workers.dev/"
 repository               : "Arrowanneee/arrowanneee.github.io"
 google_scholar_stats_use_cdn : true
 
