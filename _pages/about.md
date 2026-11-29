@@ -240,3 +240,12 @@ This Blue Sky paper proposes using people’s actions as inputs to generative NF
 - *11-2019*, China Social Welfare Foundation Charity Exhibition  
 - *10-2018*, "Design for China", National Design Exhibition  
 - *05-2018*, Grand Bay Student Joint Exhibition (HK, MO & GZ)
+
+
+<style>
+h1[id="-news"] + ul {
+  max-height: 128px;
+  overflow-y: auto;
+  padding-right: 1rem;
+}
+</style>
