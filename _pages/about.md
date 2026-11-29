@@ -115,7 +115,7 @@ Eye2Recall uses where older adults look in a photo to generate a spoken opening 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ISEA 2026</div><img src='images/echoingstreams-system.png' alt="sym" width="70%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ISEA 2026</div><img src='images/echoingstreams-system.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Echoing Streams: Constellating Calligraphic Ritual, Place and Data through Interactive Experience** 
