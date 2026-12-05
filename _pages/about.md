@@ -69,17 +69,6 @@ Proposing Cognitive Abstraction (CA), an intermediate layer transforming monolit
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/Reflexa-teaserfig.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**Reflexa: Uncovering How LLM-Supported Reflection Scaffolding Reshapes Creativity in Creative Coding**
-
-**[Anqi Wang](https://arrowanneee.github.io/)**, Zhengyi Li, Lan Luo, [Xin Tong](https://cma.hkust-gz.edu.cn/faculty-regular/tong-xin/), [Pan Hui](https://panhui.people.ust.hk/) \| [ArXiv](https://arxiv.org/abs/2601.17769)
-
-Reflexa combines prompts that encourage reflection, quick suggestions, and a branching version history so creative coders can revisit earlier choices and follow alternative directions.
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">DIS 26</div><img src='images/DesignerlyLoop-teaser.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -93,16 +82,16 @@ DesignerlyLoop introduces curated reasoning through two connected canvases. Desi
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">DIS 26</div><img src='images/DIS26-teaser-lgbt.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge">ACM CSUR</div><img src='images/CSUR.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-  
-**Dream the Dream: Futuring Communication between Lgbtq+ and Cisgender Groups in Metaverse Space** 
 
-**Anqi Wang**, Lei Han, Jiahua Dong, Muzhi Zhou, David Yip, Yuyang Wang, Pan Hui
+**Towards AI-Architecture Liberty: A Comprehensive Survey on Design and Generation of Virtual Architecture by Deep Learning**
 
-[PDF](https://dl.acm.org/doi/10.1145/3800645.3812884) \| [ArXiv](https://arxiv.org/abs/2603.18578) \| **ACM Designing Interactive Systems Conference (DIS 2026)**, Singapore, June 2026
+**Anqi Wang**, Jiahua Dong, Lik-Hang Lee, Jiachuan Shen, Pan Hui
 
-A design futuring workshop used speculative metaverse scenarios to examine barriers to communication between LGBTQ+ and cisgender groups and to imagine more inclusive interactions.
+[PDF](https://dl.acm.org/doi/full/10.1145/3688569) \| [ArXiv](https://arxiv.org/abs/2305.00510) \| **ACM Computing Surveys (CSUR)** *(Date of acceptance: 9 July 2024)*
+
+This survey maps deep-learning methods for generating virtual architecture and compares design tools by scale, scope, manipulability, and autonomy.
 </div>
 </div>
 
@@ -119,6 +108,19 @@ Eye2Recall uses where older adults look in a photo to generate a spoken opening 
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">DIS 26</div><img src='images/DIS26-teaser-lgbt.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Dream the Dream: Futuring Communication between Lgbtq+ and Cisgender Groups in Metaverse Space**
+
+**Anqi Wang**, Lei Han, Jiahua Dong, Muzhi Zhou, David Yip, Yuyang Wang, Pan Hui
+
+[PDF](https://dl.acm.org/doi/10.1145/3800645.3812884) \| [ArXiv](https://arxiv.org/abs/2603.18578) \| **ACM Designing Interactive Systems Conference (DIS 2026)**, Singapore, June 2026
+
+A design futuring workshop used speculative metaverse scenarios to examine barriers to communication between LGBTQ+ and cisgender groups and to imagine more inclusive interactions.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ISEA 2026</div><img src='images/echoingstreams-system.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -132,8 +134,21 @@ Echoing Streams combines reconstructed terrain, live calligraphy, and responsive
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge">ICMI 2022</div><img src='images/ICMI22.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Decentralized, not Dehumanized in the Metaverse: Bringing Utility to NFTs through Multimodal Interaction**
+
+**Anqi Wang**, Ze Gao, Lik-Hang Lee, Tristan Braud, Pan Hui
+
+[PDF](https://dl.acm.org/doi/pdf/10.1145/3536221.3558176) \| [ArXiv](https://arxiv.org/pdf/2206.03737) \| **24th ACM International Conference on Multimodal Interaction (ICMI 2022)** · [🏅 Blue Sky Track Best Paper Award](https://cccblog.org/2022/11/17/blue-sky-track-winners-at-icmi-2022/)
+
+This Blue Sky paper proposes using people’s actions as inputs to generative NFTs, so a digital artwork can respond to how people interact with it.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CSCW 2025</div><img src='images/CSCW25Poster.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1"> 
+<div class='paper-box-text' markdown="1">
 
 **Pinning “Reflection” on the Agenda: Investigating Reflection in Human–LLM Co-Creation for Creative Coding**
 
@@ -142,19 +157,6 @@ Echoing Streams combines reconstructed terrain, live calligraphy, and responsive
 [PDF](https://dl.acm.org/doi/10.1145/3715070.3749234) \| [ArXiv](https://arxiv.org/abs/2402.09750) \| **ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2025)**, Bergen, Norway, October 2025  *(Date of acceptance: 19 June 2025)*
 
 This study examines how creative coders reflect while working with LLMs and identifies how breaking a coding request into smaller prompts can prompt them to reconsider their goals and approach.
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge">ACM CSUR</div><img src='images/CSUR.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**Towards AI-Architecture Liberty: A Comprehensive Survey on Design and Generation of Virtual Architecture by Deep Learning**
-
-**Anqi Wang**, Jiahua Dong, Lik-Hang Lee, Jiachuan Shen, Pan Hui
-
-[PDF](https://dl.acm.org/doi/full/10.1145/3688569) \| [ArXiv](https://arxiv.org/abs/2305.00510) \| **ACM Computing Surveys (CSUR)** *(Date of acceptance: 9 July 2024)* 
-
-This survey maps deep-learning methods for generating virtual architecture and compares design tools by scale, scope, manipulability, and autonomy.
 </div>
 </div>
 
@@ -171,17 +173,14 @@ PoEmotion maps emotions detected in poems to generated Chinese calligraphy strok
 </div>
 </div>
 
-
-<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge">ICMI 2022</div><img src='images/ICMI22.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/Reflexa-teaserfig.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-  
-**Decentralized, not Dehumanized in the Metaverse: Bringing Utility to NFTs through Multimodal Interaction**
 
-**Anqi Wang**, Ze Gao, Lik-Hang Lee, Tristan Braud, Pan Hui
+**Reflexa: Uncovering How LLM-Supported Reflection Scaffolding Reshapes Creativity in Creative Coding**
 
-[PDF](https://dl.acm.org/doi/pdf/10.1145/3536221.3558176) \| [ArXiv](https://arxiv.org/pdf/2206.03737) \| **24th ACM International Conference on Multimodal Interaction (ICMI 2022)** · [🏅 Blue Sky Track Best Paper Award (3rd Place)](https://cccblog.org/2022/11/17/blue-sky-track-winners-at-icmi-2022/)
+**[Anqi Wang](https://arrowanneee.github.io/)**, Zhengyi Li, Lan Luo, [Xin Tong](https://cma.hkust-gz.edu.cn/faculty-regular/tong-xin/), [Pan Hui](https://panhui.people.ust.hk/) \| [ArXiv](https://arxiv.org/abs/2601.17769)
 
-This Blue Sky paper proposes using people’s actions as inputs to generative NFTs, so a digital artwork can respond to how people interact with it.
+Reflexa combines prompts that encourage reflection, quick suggestions, and a branching version history so creative coders can revisit earlier choices and follow alternative directions.
 </div>
 </div>
 
