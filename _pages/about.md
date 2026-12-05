@@ -46,7 +46,7 @@ I currently work in Hong Kong and Guangzhou ([MC2 lab](https://mc2-lab-hkust.net
 
 # 📑 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/CogInstrument-teaser.png' alt="sym" width="120%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/CogInstrument-teaser.png"><img src="images/CogInstrument-demo.gif" alt="CogInstrument turns a planning conversation into an editable graph, updates advice, and lets users review patterns to reuse across tasks." width="640" height="500"></picture></div></div>
 <div class='paper-box-text' markdown="1">
 
 **CogInstrument: Modeling Cognitive Processes for Bidirectional Human-LLM Alignment in Planning Tasks**
@@ -58,7 +58,7 @@ CogInstrument turns a user’s goals, preferences, and constraints into an edita
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/NexusAI-teaser.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/NexusAI-teaser.png"><img src="images/NexusAI-demo.gif" alt="NexusAI lets users enter a prompt, select and filter AI-generated ideas, decompose them into What, How, and Value fragments, and transform or recombine fragments and whole ideas." width="640" height="500"></picture></div></div>
 <div class='paper-box-text' markdown="1">
 
 **NexusAI: Enabling Design Space Exploration of Ideas through Cognitive Abstraction and Functional Decomposition**
@@ -69,7 +69,7 @@ Proposing Cognitive Abstraction (CA), an intermediate layer transforming monolit
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">DIS 26</div><img src='images/DesignerlyLoop-teaser.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">DIS 26</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/DesignerlyLoop-teaser.png"><img src="images/DesignerlyLoop-demo.gif" alt="DesignerlyLoop shows a carbon-footprint design brief, the design canvas, and the AI reasoning a designer can refine and carry forward." width="640" height="500"></picture></div></div>
 <div class='paper-box-text' markdown="1">
 
 **DesignerlyLoop: Forming Design Intent through Curated Reasoning for Human-LLM Alignment**
