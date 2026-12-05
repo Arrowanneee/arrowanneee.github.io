@@ -246,7 +246,7 @@ This Blue Sky paper proposes using people’s actions as inputs to generative NF
 
 <style>
 h1[id="-news"] + ul {
-  max-height: 128px;
+  max-height: 420px;
   overflow-y: auto;
   padding-right: 1rem;
 }
