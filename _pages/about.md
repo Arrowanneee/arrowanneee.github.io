@@ -246,8 +246,25 @@ This Blue Sky paper proposes using people’s actions as inputs to generative NF
 
 <style>
 h1[id="-news"] + ul {
-  max-height: 420px;
+  max-height: 375px;
   overflow-y: auto;
   padding-right: 1rem;
 }
 </style>
+<script>
+(() => {
+  const news = document.querySelector('h1[id="-news"] + ul');
+  const entries = [...news.children];
+  const april = entries.find(entry => entry.querySelector('em')?.textContent === '2026.04');
+  if (!april) return;
+
+  const fitNews = () => {
+    const bottom = april.getBoundingClientRect().bottom - news.getBoundingClientRect().top + news.scrollTop;
+    news.style.maxHeight = Math.ceil(bottom + 2) + 'px';
+  };
+
+  fitNews();
+  const observer = new ResizeObserver(fitNews);
+  entries.slice(0, entries.indexOf(april) + 1).forEach(entry => observer.observe(entry));
+})();
+</script>
