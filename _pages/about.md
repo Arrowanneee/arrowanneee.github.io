@@ -24,6 +24,10 @@ I currently work in Hong Kong and Guangzhou ([MC2 lab](https://mc2-lab-hkust.net
 
 
 # 🔥 News
+- *2026.07*: &nbsp; We organised the first [RiCE Workshop](https://riceworkshop.github.io/) on 13 July at Central Saint Martins, University of the Arts London.<br>
+  <a href="https://lnkd.in/p/gBw_ryuP"><img src="images/rice-workshop-olga.jpg" alt="RiCE Workshop participants gathered for a group photo" width="800" height="533" loading="lazy" style="width:24%;height:auto;vertical-align:top;"></a> <a href="https://www.linkedin.com/posts/coreyford_it-was-fantastic-and-heart-warming-to-bring-activity-7484244884791521280-01vD"><img src="images/rice-workshop-corey.jpg" alt="Two presenters speaking to attendees at the RiCE Workshop" width="800" height="531" loading="lazy" style="width:24%;height:auto;vertical-align:top;"></a>
+- *2026.06*: &nbsp; I gave oral presentations on *DesignerlyLoop* and *Dream the Dream* at ACM DIS 2026 in Singapore.<br>
+  <img src="images/dis-2026-presentation.jpg" alt="Anqi Wang presenting DesignerlyLoop at ACM DIS 2026 in Singapore" width="1678" height="1258" loading="lazy" style="width:24%;height:auto;vertical-align:top;">
 - *2026.04*: &nbsp;🎉🎉 Our two papers, *DesignerlyLoop* and *Dream the Dream*, have been fully accepted to 🇸🇬DIS 2026. 
 - *2026.03*: &nbsp; Our *Reflection in Creative Experience (RiCE) Workshop* [[Website](https://riceworkshop.github.io/)] was accepted to 🇬🇧C&C (Creativity and Cognition) Conference 2026! 
 - *2026.03*: &nbsp;I served as an AC for the DiWP track at 🇸🇬DIS 2026. 
