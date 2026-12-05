@@ -87,7 +87,7 @@ Reflexa combines prompts that encourage reflection, quick suggestions, and a bra
 
 **Anqi Wang**, Zhengyi Li, Xin Tong, Pan Hui
 
-[PDF](https://dl.acm.org/doi/10.1145/3800645.3812885) \| [ArXiv](https://arxiv.org/pdf/2511.15331) \| **Proceedings of the 2026 ACM Designing Interactive Systems Conference (DIS'26)**, Singapore, June 2026
+[PDF](https://dl.acm.org/doi/10.1145/3800645.3812885) \| [ArXiv](https://arxiv.org/pdf/2511.15331) \| **ACM Designing Interactive Systems Conference (DIS 2026)**, Singapore, June 2026
 
 DesignerlyLoop introduces curated reasoning through two connected canvases. Designers can organize their evolving intent on one canvas and inspect, edit, or selectively regenerate AI-proposed reasoning on the other.
 </div>
@@ -100,7 +100,7 @@ DesignerlyLoop introduces curated reasoning through two connected canvases. Desi
 
 **Anqi Wang**, Lei Han, Jiahua Dong, Muzhi Zhou, David Yip, Yuyang Wang, Pan Hui
 
-[PDF](https://dl.acm.org/doi/10.1145/3800645.3812884) \| [ArXiv](https://arxiv.org/abs/2603.18578) \| **Proceedings of the 2026 ACM Designing Interactive Systems Conference (DIS'26)**, Singapore, June 2026
+[PDF](https://dl.acm.org/doi/10.1145/3800645.3812884) \| [ArXiv](https://arxiv.org/abs/2603.18578) \| **ACM Designing Interactive Systems Conference (DIS 2026)**, Singapore, June 2026
 
 A design futuring workshop used speculative metaverse scenarios to examine barriers to communication between LGBTQ+ and cisgender groups and to imagine more inclusive interactions.
 </div>
@@ -113,7 +113,7 @@ A design futuring workshop used speculative metaverse scenarios to examine barri
 
 Han Lei, Mingnan Wei, Qiongyan Chen, **Anqi Wang**, Rong Pang, David Yip 
 
-[PDF](https://dl.acm.org/doi/abs/10.1145/3742413.3789085) \| [ArXiv](https://arxiv.org/abs/2508.02232) \| **Proceedings of the 2026 ACM Conference on Intelligent User Interfaces (IUI 2026)**, July, 2026, Paphos, Cyprus
+[PDF](https://dl.acm.org/doi/abs/10.1145/3742413.3789085) \| [ArXiv](https://arxiv.org/abs/2508.02232) \| **ACM International Conference on Intelligent User Interfaces (IUI 2026)**, July, 2026, Paphos, Cyprus
 
 Eye2Recall uses where older adults look in a photo to generate a spoken opening question about a detail they are attending to.
 </div>
@@ -126,7 +126,7 @@ Eye2Recall uses where older adults look in a photo to generate a spoken opening 
 
 Lei Han, **Anqi Wang**, Ziqi Lin, David Yip 
 
-**International Symposium on Electronic / Emerging Art (ISEA 2026)**, Dubai, United Arab Emirates *(Date of acceptance: 27 Feb 2026)* 
+**31st International Symposium on Electronic/Emerging Art (ISEA 2026)**, Dubai, United Arab Emirates *(Date of acceptance: 27 Feb 2026)*
 
 Echoing Streams combines reconstructed terrain, live calligraphy, and responsive sound. Each participant’s brushstrokes become part of a shared composition inspired by Qu Shui Liu Shang.
 </div>
@@ -139,7 +139,7 @@ Echoing Streams combines reconstructed terrain, live calligraphy, and responsive
 
 **Anqi Wang**, Zhizhuo Yin, Yulu Hu, Yuanyuan Mao, Lei Han, Xin Tong, Keqin Jiao, Pan Hui
 
-[PDF](https://dl.acm.org/doi/10.1145/3715070.3749234) \| [ArXiv](https://arxiv.org/abs/2402.09750) \| **Proceedings of the ACM Conference on Computer-Supported Cooperative Work & Social Computing (CSCW '25)**, Bergen, Norway, October 2025  *(Date of acceptance: 19 June 2025)*
+[PDF](https://dl.acm.org/doi/10.1145/3715070.3749234) \| [ArXiv](https://arxiv.org/abs/2402.09750) \| **ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2025)**, Bergen, Norway, October 2025  *(Date of acceptance: 19 June 2025)*
 
 This study examines how creative coders reflect while working with LLMs and identifies how breaking a coding request into smaller prompts can prompt them to reconsider their goals and approach.
 </div>
@@ -165,7 +165,7 @@ This survey maps deep-learning methods for generating virtual architecture and c
 
 Tiancheng Liu, **Anqi Wang**, Xinda Chen, Jing Yan, Yan Li, Pan Hui, Kang Zhang 
 
-[ArXiv](https://arxiv.org/pdf/2504.13567) \| **International Symposium on Electronic Art 2024 (ISEA 2024), Brisbane, Australia, June 2024** 
+[ArXiv](https://arxiv.org/pdf/2504.13567) \| **29th International Symposium on Electronic Art (ISEA 2024)**, Brisbane, Australia, June 2024
 
 PoEmotion maps emotions detected in poems to generated Chinese calligraphy strokes, using the visual form of the writing to convey how a poem feels.
 </div>
@@ -179,7 +179,7 @@ PoEmotion maps emotions detected in poems to generated Chinese calligraphy strok
 
 **Anqi Wang**, Ze Gao, Lik-Hang Lee, Tristan Braud, Pan Hui
 
-[PDF](https://dl.acm.org/doi/pdf/10.1145/3536221.3558176) \| [ArXiv](https://arxiv.org/pdf/2206.03737) \| **ICMI 2022**
+[PDF](https://dl.acm.org/doi/pdf/10.1145/3536221.3558176) \| [ArXiv](https://arxiv.org/pdf/2206.03737) \| **24th ACM International Conference on Multimodal Interaction (ICMI 2022)** · [🏅 Blue Sky Track Best Paper Award (3rd Place)](https://cccblog.org/2022/11/17/blue-sky-track-winners-at-icmi-2022/)
 
 This Blue Sky paper proposes using people’s actions as inputs to generative NFTs, so a digital artwork can respond to how people interact with it.
 </div>
@@ -191,13 +191,13 @@ This Blue Sky paper proposes using people’s actions as inputs to generative NF
 
 </div>
 
-- [Envisioning A Hyper-Learning System in the Age of Metaverse](https://doi.org/10.1145/3574131.3574427) · **A. Wang**, Z. Gao, Z. Wang, P. Hui, T. Braud · SIGGRAPH VRCAI 2022
-- [Interspaces Between Nature and the City](https://doi.org/10.1145/3565698.3587395) · Z. Bai, Y. Wang, J. Guo, **A. Wang**, et al. · Chinese CHI 2022
-- [Meditation in Motion: Interactive Media Art Visualization Based on Ancient Tai Chi Chuan](https://doi.org/10.1145/3503161.3549967) · Z. Gao, **A. Wang**, P. Hui, T. Braud · ACM Multimedia 2022
-- [Digital Art in the Age of Metaverse and NFT: Content and Creation](https://www.researchgate.net/publication/371306607_Digital_Art_In_The_Age_Of_Metaverse_And_Nft_Content_And_Creation) · Z. Gao, **A. Wang**, V. Guljajeva, P. Hui, T. Braud · Computer Art Congress 7, 2022
-- [VR PreM+: An Immersive Pre-learning Branching Visualization System for Museum Tours](https://doi.org/10.1145/3629606.3629643) · Z. Gao, X. Li, C. Liu, X. Wang, **A. Wang**, L. Yang, Y. Wang, P. Hui, T. Braud · Chinese CHI 2023
-- [Bridging Curatorial Intent and Visiting Experience: Using AR Guidance as a Storytelling Tool](https://doi.org/10.1145/3574131.3574438) · Z. Gao, **A. Wang**, P. Hui, T. Braud · SIGGRAPH VRCAI 2022 · *Co-first authors*
-- [Urban Cultural Inheritance: GANs Assisted Street Façade Design in VR Based on Hakka Settlements]([https://doi.org/10.52842/conf.caadria.2023.1.473](https://papers.cumincad.org/cgi-bin/works/paper/caadria2023_384)) · J. Dong, Q. Jiang, **A. Wang**, Y. Wang · CAADRIA 2023
+- [Envisioning A Hyper-Learning System in the Age of Metaverse](https://doi.org/10.1145/3574131.3574427) · **A. Wang**, Z. Gao, Z. Wang, P. Hui, T. Braud · 18th ACM SIGGRAPH International Conference on Virtual-Reality Continuum and its Applications in Industry (VRCAI 2022)
+- [Interspaces Between Nature and the City](https://doi.org/10.1145/3565698.3587395) · Z. Bai, Y. Wang, J. Guo, **A. Wang**, et al. · 10th International Symposium of Chinese CHI (Chinese CHI 2022)
+- [Meditation in Motion: Interactive Media Art Visualization Based on Ancient Tai Chi Chuan](https://doi.org/10.1145/3503161.3549967) · Z. Gao, **A. Wang**, P. Hui, T. Braud · 30th ACM International Conference on Multimedia (ACM MM 2022)
+- [Digital Art in the Age of Metaverse and NFT: Content and Creation](https://www.researchgate.net/publication/371306607_Digital_Art_In_The_Age_Of_Metaverse_And_Nft_Content_And_Creation) · Z. Gao, **A. Wang**, V. Guljajeva, P. Hui, T. Braud · 7th Computer Art Congress (CAC 2022)
+- [VR PreM+: An Immersive Pre-learning Branching Visualization System for Museum Tours](https://doi.org/10.1145/3629606.3629643) · Z. Gao, X. Li, C. Liu, X. Wang, **A. Wang**, L. Yang, Y. Wang, P. Hui, T. Braud · 11th International Symposium of Chinese CHI (Chinese CHI 2023)
+- [Bridging Curatorial Intent and Visiting Experience: Using AR Guidance as a Storytelling Tool](https://doi.org/10.1145/3574131.3574438) · Z. Gao, **A. Wang**, P. Hui, T. Braud · 18th ACM SIGGRAPH International Conference on Virtual-Reality Continuum and its Applications in Industry (VRCAI 2022) · *Co-first authors*
+- [Urban Cultural Inheritance: GANs Assisted Street Façade Design in VR Based on Hakka Settlements]([https://doi.org/10.52842/conf.caadria.2023.1.473](https://papers.cumincad.org/cgi-bin/works/paper/caadria2023_384)) · J. Dong, Q. Jiang, **A. Wang**, Y. Wang · 28th International Conference on Computer-Aided Architectural Design Research in Asia (CAADRIA 2023)
 
 
 
