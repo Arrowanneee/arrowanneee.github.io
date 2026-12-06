@@ -73,13 +73,7 @@ A shelf in progress — my favorites from WeChat Reading, and the notes I argue 
 
 </div>
 
-<img src='/images/beyond-research/books-stack.jpg' alt='A stack of books, Simone de Beauvoir on top' loading='lazy' style='max-width: 320px; width: 100%; border-radius: 8px;'>
-
-*Each stuff constitutes my sense of safety.*
-
 ## Reading notes
-
-Click a cover above to jump to its note. Each note starts with what the book is and how I read it on WeChat Reading — my own comment comes first where I have written one.
 
 <span class='anchor' id='orientalism'></span>
 
