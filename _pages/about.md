@@ -242,6 +242,328 @@ Reflexa combines prompts that encourage reflection, quick suggestions, and a bra
 - *10-2018*, "Design for China", National Design Exhibition  
 - *05-2018*, Grand Bay Student Joint Exhibition (HK, MO & GZ)
 
+<span class='anchor' id='beyond-research'></span>
+
+# 🧭 Beyond Research
+
+Research is only one part of how I think. Outside the lab, I keep a few long-running interests — they feed back into how I notice, read, and make things.
+
+<div class='interest-grid' markdown='0'>
+
+<div class='interest-card' markdown='1'>
+
+### ✈️ Travel — Waymarks
+
+Travel is a long-term habit, not a break from work — I keep a travel memory map, Waymarks, of 51 places and 348 memories.
+
+<a href='/travel/'><img class='interest-photo' src='images/beyond-research/waymarks-cover.jpg' alt='Waymarks — my travel memory map' loading='lazy'></a>
+
+[All travel →](/travel/)
+
+
+</div>
+
+<div class='interest-card' markdown='1'>
+
+### 🎨 Art &amp; Design
+
+Before HCI, I trained in architecture and design, and I still make things that are meant to be walked through, not just read.
+
+<a href='/art/'><img class='interest-photo' src='images/art-design/hyper-learning-01.jpg' alt='Hyper-Learning and Unlearning — a point-cloud scan of a room' loading='lazy'></a>
+
+[All art &amp; design →](/art/)
+
+
+</div>
+
+<div class='interest-card' markdown='1'>
+
+### 📚 Books
+
+<div class='photo-pair' markdown='0'>
+<a href='/books/#orientalism'><img src='images/beyond-research/orientalism-cover.jpg' alt='Orientalism by Edward W. Said, HKUST Library copy' loading='lazy'></a>
+<a href='/books/#orientalism'><img src='images/beyond-research/orientalism-contents.jpg' alt='Contents page of Orientalism' loading='lazy'></a>
+</div>
+
+*Orientalism* was the first book I borrowed at HKUST — I'm grateful I could read so many books by the sea.
+
+[All books →](/books/)
+
+</div>
+
+</div>
+
+<div class='podcast-list' markdown='0'>
+<div class='podcast-head'><strong>🎙️ Edgerunner — 边缘漫游</strong><span>10 episodes · <a href='https://open.spotify.com/show/3csALDQDaiWd3znq1JFAks'>Spotify →</a></span></div>
+<p class='podcast-intro'>As a podcaster, I started Edgerunner with a friend in the spare hours of my PhD — a Chinese academic podcast sharing ideas from the margins.</p>
+<div class='podcast-rows'>
+<div class='podcast-row open'>
+<button class='podcast-row-head' type='button' aria-expanded='true'>
+<span class='podcast-num'>E.10</span>
+<span class='podcast-title'>触觉何以构建亲密？——从情感触觉到动物型陪伴机器人的人机交互</span>
+<span class='podcast-meta'>2025-12-01 · 1:08:35</span>
+<span class='podcast-chevron'>▸</span>
+</button>
+<div class='podcast-player'>
+<iframe data-testid='embed-iframe' src='https://open.spotify.com/embed/episode/5C6LLOpxbkWcpQHV99lkLo?utm_source=generator&theme=0' data-src='https://open.spotify.com/embed/episode/5C6LLOpxbkWcpQHV99lkLo?utm_source=generator&theme=0' style='border-radius:12px' width='100%' height='152' frameBorder='0' allowfullscreen='' allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture' loading='lazy'></iframe>
+</div>
+</div>
+<div class='podcast-row'>
+<button class='podcast-row-head' type='button' aria-expanded='false'>
+<span class='podcast-num'>E.9</span>
+<span class='podcast-title'>空间科学里的公园研究：从社会逻辑到计算机视觉</span>
+<span class='podcast-meta'>2025-09-24 · 58:46</span>
+<span class='podcast-chevron'>▸</span>
+</button>
+<div class='podcast-player' hidden>
+<iframe data-testid='embed-iframe' data-src='https://open.spotify.com/embed/episode/2QA1xNeyO36I1nJof4Aj5Z?utm_source=generator&theme=0' style='border-radius:12px' width='100%' height='152' frameBorder='0' allowfullscreen='' allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture' loading='lazy'></iframe>
+</div>
+</div>
+<div class='podcast-row'>
+<button class='podcast-row-head' type='button' aria-expanded='false'>
+<span class='podcast-num'>E.8</span>
+<span class='podcast-title'>文化研究与数字女性主义：社媒网络话语分析的复杂性与虚假的赋权</span>
+<span class='podcast-meta'>2025-05-24 · 1:24:31</span>
+<span class='podcast-chevron'>▸</span>
+</button>
+<div class='podcast-player' hidden>
+<iframe data-testid='embed-iframe' data-src='https://open.spotify.com/embed/episode/4nAAkuAzXINCPSmhl6GUmw?utm_source=generator&theme=0' style='border-radius:12px' width='100%' height='152' frameBorder='0' allowfullscreen='' allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture' loading='lazy'></iframe>
+</div>
+</div>
+<div class='podcast-row'>
+<button class='podcast-row-head' type='button' aria-expanded='false'>
+<span class='podcast-num'>E.7</span>
+<span class='podcast-title'>东亚如何作为中西方艺术交流枢纽？日本具体派、意大利新先锋派与中国当代</span>
+<span class='podcast-meta'>2025-01-28 · 54:59</span>
+<span class='podcast-chevron'>▸</span>
+</button>
+<div class='podcast-player' hidden>
+<iframe data-testid='embed-iframe' data-src='https://open.spotify.com/embed/episode/1gi50eN0xLeGi46OoGbCT1?utm_source=generator&theme=0' style='border-radius:12px' width='100%' height='152' frameBorder='0' allowfullscreen='' allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture' loading='lazy'></iframe>
+</div>
+</div>
+<div class='podcast-row'>
+<button class='podcast-row-head' type='button' aria-expanded='false'>
+<span class='podcast-num'>E.6</span>
+<span class='podcast-title'>城乡规划视角的灾害治理：机制、实践与决策的全景式探索</span>
+<span class='podcast-meta'>2025-01-15 · 46:55</span>
+<span class='podcast-chevron'>▸</span>
+</button>
+<div class='podcast-player' hidden>
+<iframe data-testid='embed-iframe' data-src='https://open.spotify.com/embed/episode/6KzXcdtCf4bW2s8xagoRZg?utm_source=generator&theme=0' style='border-radius:12px' width='100%' height='152' frameBorder='0' allowfullscreen='' allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture' loading='lazy'></iframe>
+</div>
+</div>
+<div class='podcast-row'>
+<button class='podcast-row-head' type='button' aria-expanded='false'>
+<span class='podcast-num'>E.5</span>
+<span class='podcast-title'>在心理学的镜子中，映照抗逆力的真实旅程</span>
+<span class='podcast-meta'>2024-11-01 · 1:03:26</span>
+<span class='podcast-chevron'>▸</span>
+</button>
+<div class='podcast-player' hidden>
+<iframe data-testid='embed-iframe' data-src='https://open.spotify.com/embed/episode/0OOqrlwd7yOk1i6lw2twgU?utm_source=generator&theme=0' style='border-radius:12px' width='100%' height='152' frameBorder='0' allowfullscreen='' allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture' loading='lazy'></iframe>
+</div>
+</div>
+<div class='podcast-row'>
+<button class='podcast-row-head' type='button' aria-expanded='false'>
+<span class='podcast-num'>E.4</span>
+<span class='podcast-title'>人类学视角的“有争议”的乡土建筑遗产，治愈的哲学与生活的力量</span>
+<span class='podcast-meta'>2024-05-10 · 1:38:52</span>
+<span class='podcast-chevron'>▸</span>
+</button>
+<div class='podcast-player' hidden>
+<iframe data-testid='embed-iframe' data-src='https://open.spotify.com/embed/episode/05eN2Q8nDuAoTqd4uP21v6?utm_source=generator&theme=0' style='border-radius:12px' width='100%' height='152' frameBorder='0' allowfullscreen='' allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture' loading='lazy'></iframe>
+</div>
+</div>
+<div class='podcast-row'>
+<button class='podcast-row-head' type='button' aria-expanded='false'>
+<span class='podcast-num'>E.3</span>
+<span class='podcast-title'>艺术与时代精神 ——通过艺术史理解世界</span>
+<span class='podcast-meta'>2024-04-15 · 51:37</span>
+<span class='podcast-chevron'>▸</span>
+</button>
+<div class='podcast-player' hidden>
+<iframe data-testid='embed-iframe' data-src='https://open.spotify.com/embed/episode/1wuwdHy6XMemRSqwwWBLjr?utm_source=generator&theme=0' style='border-radius:12px' width='100%' height='152' frameBorder='0' allowfullscreen='' allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture' loading='lazy'></iframe>
+</div>
+</div>
+<div class='podcast-row'>
+<button class='podcast-row-head' type='button' aria-expanded='false'>
+<span class='podcast-num'>E.2</span>
+<span class='podcast-title'>漫谈HCI：拥有这些HCI知识便签=从学界、业界到所有可能性</span>
+<span class='podcast-meta'>2024-03-12 · 1:02:13</span>
+<span class='podcast-chevron'>▸</span>
+</button>
+<div class='podcast-player' hidden>
+<iframe data-testid='embed-iframe' data-src='https://open.spotify.com/embed/episode/0IZoVb7RkXpDEwyfYLx00R?utm_source=generator&theme=0' style='border-radius:12px' width='100%' height='152' frameBorder='0' allowfullscreen='' allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture' loading='lazy'></iframe>
+</div>
+</div>
+<div class='podcast-row'>
+<button class='podcast-row-head' type='button' aria-expanded='false'>
+<span class='podcast-num'>E.1</span>
+<span class='podcast-title'>城市的公平应由谁来主张？从行为地理学、理想乌托邦到参与式设计</span>
+<span class='podcast-meta'>2024-02-08 · 47:44</span>
+<span class='podcast-chevron'>▸</span>
+</button>
+<div class='podcast-player' hidden>
+<iframe data-testid='embed-iframe' data-src='https://open.spotify.com/embed/episode/2hmFXfWazrR18lsjaJBAi0?utm_source=generator&theme=0' style='border-radius:12px' width='100%' height='152' frameBorder='0' allowfullscreen='' allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture' loading='lazy'></iframe>
+</div>
+</div>
+</div>
+</div>
+<script>
+(function () {
+  var rows = document.querySelectorAll('.podcast-row');
+  rows.forEach(function (row) {
+    var head = row.querySelector('.podcast-row-head');
+    var player = row.querySelector('.podcast-player');
+    var frame = row.querySelector('iframe');
+    head.addEventListener('click', function () {
+      var wasOpen = row.classList.contains('open');
+      rows.forEach(function (r) {
+        r.classList.remove('open');
+        r.querySelector('.podcast-player').hidden = true;
+        r.querySelector('.podcast-row-head').setAttribute('aria-expanded', 'false');
+      });
+      if (!wasOpen) {
+        if (!frame.getAttribute('src')) frame.setAttribute('src', frame.dataset.src);
+        player.hidden = false;
+        row.classList.add('open');
+        head.setAttribute('aria-expanded', 'true');
+        player.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    });
+  });
+})();
+</script>
+</div>
+
+<style>
+.interest-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 1.5rem 0 1rem 0;
+}
+@media (min-width: 768px) {
+  .interest-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.interest-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.25rem 1.25rem 1rem 1.25rem;
+}
+.interest-card h3 {
+  margin-top: 0;
+  font-size: 1.05rem;
+}
+.interest-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.interest-note {
+  font-size: 0.9rem;
+  color: #666;
+  border-top: 1px solid #efefef;
+  padding-top: 1rem;
+}
+.interest-photo {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 0.75rem;
+  display: block;
+}
+.interest-caption {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 0.25rem;
+}
+.photo-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  max-width: 600px;
+  margin: 0.75rem auto 0;
+}
+.photo-pair img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+}
+.podcast-list {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1rem 1rem 0.5rem 1rem;
+  margin-top: 1rem;
+}
+.podcast-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+.podcast-head span {
+  font-size: 0.85rem;
+  color: #666;
+  white-space: nowrap;
+}
+.podcast-intro {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0 0 0.75rem 0;
+}
+.podcast-rows {
+  max-height: 420px;
+  overflow-y: auto;
+  border-top: 1px solid #efefef;
+}
+.podcast-row + .podcast-row {
+  border-top: 1px solid #efefef;
+}
+.podcast-row-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.6rem 0.25rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+}
+.podcast-num {
+  font-size: 0.85rem;
+  color: #666;
+  min-width: 2.5rem;
+}
+.podcast-title {
+  font-size: 0.95rem;
+  flex: 1;
+}
+.podcast-meta {
+  font-size: 0.8rem;
+  color: #666;
+  white-space: nowrap;
+}
+.podcast-chevron {
+  font-size: 0.85rem;
+  color: #666;
+  transition: transform 0.15s;
+}
+.podcast-row.open .podcast-chevron {
+  transform: rotate(90deg);
+}
+.podcast-player {
+  padding: 0 0 0.75rem 0;
+}
+.podcast-player iframe {
+  display: block;
+}
+</style>
 
 <style>
 h1[id="-news"] + ul {
