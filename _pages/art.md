@@ -2,7 +2,7 @@
 permalink: /art/
 title: "Art & Design"
 excerpt: "Two projects and six photography series."
-author_profile: true
+author_profile: false
 redirect_from:
   - /art.html
 ---

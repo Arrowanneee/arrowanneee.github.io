@@ -2,7 +2,7 @@
 permalink: /books/
 title: "Books"
 excerpt: "A shelf in progress — the books I keep returning to, with a short note on each."
-author_profile: true
+author_profile: false
 redirect_from:
   - /books.html
 ---
