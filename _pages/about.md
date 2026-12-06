@@ -294,7 +294,7 @@ Before HCI, I trained in architecture and design, and I still make things that a
 </div>
 
 <div class='podcast-list' markdown='0'>
-<div class='podcast-head'><strong>🎙️ Edgerunner — 边缘漫游</strong><span>10 episodes · <a href='https://open.spotify.com/show/3csALDQDaiWd3znq1JFAks'>Spotify →</a></span></div>
+<div class='podcast-head'><strong>🎙️ Edgerunner — 边缘漫游</strong></div>
 <p class='podcast-intro'>As a podcaster, I started Edgerunner with a friend in the spare hours of my PhD — a Chinese academic podcast sharing ideas from the margins.</p>
 <div class='podcast-rows'>
 <div class='podcast-row open'>
@@ -408,6 +408,7 @@ Before HCI, I trained in architecture and design, and I still make things that a
 </div>
 </div>
 </div>
+<div class='podcast-foot'>10 episodes · <a href='https://open.spotify.com/show/3csALDQDaiWd3znq1JFAks'>Spotify →</a></div>
 </div>
 <script>
 (function () {
@@ -508,6 +509,13 @@ Before HCI, I trained in architecture and design, and I still make things that a
   font-size: 0.85rem;
   color: #666;
   white-space: nowrap;
+}
+.podcast-foot {
+  font-size: 0.85rem;
+  color: #666;
+  text-align: right;
+  padding: 0.75rem 0.25rem 0.25rem 0.25rem;
+  border-top: 1px solid #efefef;
 }
 .podcast-intro {
   font-size: 0.95rem;
