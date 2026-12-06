@@ -7,10 +7,6 @@ redirect_from:
   - /art.html
 ---
 
-With 3+y experience, I work with various stakeholders. From architectural design and research to product design and HCI research. Presentation is my destiny, storytelling is my daily routine.
-
----
-
 ## Hyper-Learning and Unlearning
 
 <img class='art-img' src='/images/art-design/hyper-learning-01.jpg' alt='Chapter 1 — a point-cloud scan of a room, two people, one holding a glowing phone' loading='lazy'>
