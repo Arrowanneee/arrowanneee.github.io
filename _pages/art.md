@@ -37,45 +37,45 @@ The research cluster will explore what navigating media ecologies and compressio
 
 The three videos on the Cargo page could not be carried over — the YouTube video is unavailable and the Vimeo video is private, and the local video files are not downloadable. The stills below are the visual record.
 
-<img class='art-img' src='images/art-design/hyper-learning-01.jpg' alt='Chapter 1 — a point-cloud scan of a room, two people, one holding a glowing phone' loading='lazy'>
+<img class='art-img' src='/images/art-design/hyper-learning-01.jpg' alt='Chapter 1 — a point-cloud scan of a room, two people, one holding a glowing phone' loading='lazy'>
 <p class='art-cap'>Chapter 1 — a point-cloud scan of a room: two people, one holding a glowing phone.</p>
 
-<img class='art-img' src='images/art-design/hyper-learning-02.jpg' alt='Chapter 4, page 25 — Mapping in the Architecture Learning: Search and Output of Metadata' loading='lazy'>
+<img class='art-img' src='/images/art-design/hyper-learning-02.jpg' alt='Chapter 4, page 25 — Mapping in the Architecture Learning: Search and Output of Metadata' loading='lazy'>
 <p class='art-cap'>Chapter 4, p. 25 — Mapping in the Architecture Learning: Search and Output of Metadata.</p>
 
-<img class='art-img' src='images/art-design/hyper-learning-03.jpg' alt='Chapter 0, page 5 — The Shifting State of Human Learning, from Physical to Virtual' loading='lazy'>
+<img class='art-img' src='/images/art-design/hyper-learning-03.jpg' alt='Chapter 0, page 5 — The Shifting State of Human Learning, from Physical to Virtual' loading='lazy'>
 <p class='art-cap'>Chapter 0, p. 5 — The Shifting State of Human Learning: Physical, Reality + Virtual, Virtual.</p>
 
-<img class='art-img' src='images/art-design/hyper-learning-04.png' alt='London — a flicker and comment compression map' loading='lazy'>
+<img class='art-img' src='/images/art-design/hyper-learning-04.png' alt='London — a flicker and comment compression map' loading='lazy'>
 <p class='art-cap'>London — flicker and comment compression map.</p>
 
-<img class='art-img' src='images/art-design/hyper-learning-06.jpg' alt='Chapter 0, page 6 — Virtualization of Spatial Entities: the physical campus dissolved' loading='lazy'>
+<img class='art-img' src='/images/art-design/hyper-learning-06.jpg' alt='Chapter 0, page 6 — Virtualization of Spatial Entities: the physical campus dissolved' loading='lazy'>
 <p class='art-cap'>Chapter 0, p. 6 — Virtualization of Spatial Entities: the physical campus dissolved.</p>
 
-<img class='art-img' src='images/art-design/hyper-learning-07.jpg' alt='Chapter 4, page 24 — Mapping in the Architecture Learning: Video Showing Venue' loading='lazy'>
+<img class='art-img' src='/images/art-design/hyper-learning-07.jpg' alt='Chapter 4, page 24 — Mapping in the Architecture Learning: Video Showing Venue' loading='lazy'>
 <p class='art-cap'>Chapter 4, p. 24 — Mapping in the Architecture Learning: Video Showing Venue.</p>
 
 #### Media Popularity — inside Hyper-Learning
 
 Chapter 4: How the Source of City Information Is Used. [ Mapping in the Architecture Learning: Virtual Media ]
 
-<img class='art-img' src='images/art-design/hyper-learning-05.jpg' alt='Chapter 4, page 23 — Mapping in the Architecture Learning: Virtual Media, a dark London map covered in thumbnails' loading='lazy'>
+<img class='art-img' src='/images/art-design/hyper-learning-05.jpg' alt='Chapter 4, page 23 — Mapping in the Architecture Learning: Virtual Media, a dark London map covered in thumbnails' loading='lazy'>
 <p class='art-cap'>Chapter 4, p. 23 — Mapping in the Architecture Learning: Virtual Media. GPS points, images and data information on social media. Scale 1:100000.</p>
 
 ### Hierarchy and Deviation
 
 Hierarchy and Deviation explores the relationship between hierarchy and deviation in the context of the city. The city is a hierarchical system, and deviation is a way to challenge the hierarchy. The project explores the possibility of deviation in the city, and its potential to create new forms of urban life — a response to a city increasingly dominated by the logic of capital and the power of the state. It is a collaboration between the artist and the architect.
 
-<img class='art-img' src='images/art-design/hierarchy-01.png' alt='Interior view looking up through a circular opening, a bright magenta beam, a white sculptural figure' loading='lazy'>
+<img class='art-img' src='/images/art-design/hierarchy-01.png' alt='Interior view looking up through a circular opening, a bright magenta beam, a white sculptural figure' loading='lazy'>
 <p class='art-cap'>Interior, looking up through a circular opening — a magenta beam and a white figure.</p>
 
-<img class='art-img' src='images/art-design/hierarchy-02.jpg' alt='Glitch architectural collage — a grey high-rise, a transparent tower with green and purple glitch blocks, a small screen showing a woman’s face' loading='lazy'>
+<img class='art-img' src='/images/art-design/hierarchy-02.jpg' alt='Glitch architectural collage — a grey high-rise, a transparent tower with green and purple glitch blocks, a small screen showing a woman’s face' loading='lazy'>
 <p class='art-cap'>Glitch collage — a grey high-rise, a transparent tower, a small screen.</p>
 
-<img class='art-img' src='images/art-design/hierarchy-03.png' alt='A tall stacked media tower at night in a dark street, people below, purple and pink screens at its base' loading='lazy'>
+<img class='art-img' src='/images/art-design/hierarchy-03.png' alt='A tall stacked media tower at night in a dark street, people below, purple and pink screens at its base' loading='lazy'>
 <p class='art-cap'>The media tower at night — stacked screens over a dark street.</p>
 
-<img class='art-img' src='images/art-design/hierarchy-04.jpg' alt='The Media Derivation Spectacle in Pan-entertainment Era: Hierarchy and Deviation — full presentation board' loading='lazy'>
+<img class='art-img' src='/images/art-design/hierarchy-04.jpg' alt='The Media Derivation Spectacle in Pan-entertainment Era: Hierarchy and Deviation — full presentation board' loading='lazy'>
 <p class='art-cap'>The Media Derivation Spectacle in Pan-entertainment Era: Hierarchy and Deviation — the full board.</p>
 
 ---
@@ -86,70 +86,70 @@ Photography, from Fluttering down — in the order it appears on Cargo.
 
 ### Mundane &amp; Fluttering
 
-<img class='art-img' src='images/art-design/mundane-01.jpg' alt='Mundane and Fluttering 1' loading='lazy'>
-<img class='art-img' src='images/art-design/mundane-02.jpg' alt='Mundane and Fluttering 2' loading='lazy'>
-<img class='art-img' src='images/art-design/mundane-03.jpg' alt='Mundane and Fluttering 3' loading='lazy'>
-<img class='art-img' src='images/art-design/mundane-04.jpg' alt='Mundane and Fluttering 4' loading='lazy'>
-<img class='art-img' src='images/art-design/mundane-05.jpg' alt='Mundane and Fluttering 5' loading='lazy'>
-<img class='art-img' src='images/art-design/mundane-06.jpg' alt='Mundane and Fluttering 6' loading='lazy'>
-<img class='art-img' src='images/art-design/mundane-07.jpg' alt='Mundane and Fluttering 7' loading='lazy'>
-<img class='art-img' src='images/art-design/mundane-08.jpg' alt='Mundane and Fluttering 8' loading='lazy'>
-<img class='art-img' src='images/art-design/mundane-09.jpg' alt='Mundane and Fluttering 9' loading='lazy'>
+<img class='art-img' src='/images/art-design/mundane-01.jpg' alt='Mundane and Fluttering 1' loading='lazy'>
+<img class='art-img' src='/images/art-design/mundane-02.jpg' alt='Mundane and Fluttering 2' loading='lazy'>
+<img class='art-img' src='/images/art-design/mundane-03.jpg' alt='Mundane and Fluttering 3' loading='lazy'>
+<img class='art-img' src='/images/art-design/mundane-04.jpg' alt='Mundane and Fluttering 4' loading='lazy'>
+<img class='art-img' src='/images/art-design/mundane-05.jpg' alt='Mundane and Fluttering 5' loading='lazy'>
+<img class='art-img' src='/images/art-design/mundane-06.jpg' alt='Mundane and Fluttering 6' loading='lazy'>
+<img class='art-img' src='/images/art-design/mundane-07.jpg' alt='Mundane and Fluttering 7' loading='lazy'>
+<img class='art-img' src='/images/art-design/mundane-08.jpg' alt='Mundane and Fluttering 8' loading='lazy'>
+<img class='art-img' src='/images/art-design/mundane-09.jpg' alt='Mundane and Fluttering 9' loading='lazy'>
 
 ### Shadowy &amp; Indistinct
 
 *Mastless, upon a monstrous, shoreless sea* — [Mystical Moments](https://zxzhang.com/Mystical-Moments)
 
-<img class='art-img' src='images/art-design/shadowy-01.jpg' alt='Shadowy and Indistinct 1' loading='lazy'>
-<img class='art-img' src='images/art-design/shadowy-02.jpg' alt='Shadowy and Indistinct 2' loading='lazy'>
-<img class='art-img' src='images/art-design/shadowy-03.jpg' alt='Shadowy and Indistinct 3' loading='lazy'>
+<img class='art-img' src='/images/art-design/shadowy-01.jpg' alt='Shadowy and Indistinct 1' loading='lazy'>
+<img class='art-img' src='/images/art-design/shadowy-02.jpg' alt='Shadowy and Indistinct 2' loading='lazy'>
+<img class='art-img' src='/images/art-design/shadowy-03.jpg' alt='Shadowy and Indistinct 3' loading='lazy'>
 
 ### MATRIX City
 
-<img class='art-img' src='images/art-design/matrix-01.jpg' alt='MATRIX City 1' loading='lazy'>
-<img class='art-img' src='images/art-design/matrix-02.jpg' alt='MATRIX City 2' loading='lazy'>
-<img class='art-img' src='images/art-design/matrix-03.jpg' alt='MATRIX City 3' loading='lazy'>
-<img class='art-img' src='images/art-design/matrix-04.jpg' alt='MATRIX City 4' loading='lazy'>
-<img class='art-img' src='images/art-design/matrix-05.jpg' alt='MATRIX City 5' loading='lazy'>
-<img class='art-img' src='images/art-design/matrix-06.jpg' alt='MATRIX City 6' loading='lazy'>
-<img class='art-img' src='images/art-design/matrix-07.jpg' alt='MATRIX City 7' loading='lazy'>
-<img class='art-img' src='images/art-design/matrix-08.jpg' alt='MATRIX City 8' loading='lazy'>
-<img class='art-img' src='images/art-design/matrix-09.jpg' alt='MATRIX City 9' loading='lazy'>
-<img class='art-img' src='images/art-design/matrix-10.jpg' alt='MATRIX City 10' loading='lazy'>
-<img class='art-img' src='images/art-design/matrix-11.jpg' alt='MATRIX City 11' loading='lazy'>
+<img class='art-img' src='/images/art-design/matrix-01.jpg' alt='MATRIX City 1' loading='lazy'>
+<img class='art-img' src='/images/art-design/matrix-02.jpg' alt='MATRIX City 2' loading='lazy'>
+<img class='art-img' src='/images/art-design/matrix-03.jpg' alt='MATRIX City 3' loading='lazy'>
+<img class='art-img' src='/images/art-design/matrix-04.jpg' alt='MATRIX City 4' loading='lazy'>
+<img class='art-img' src='/images/art-design/matrix-05.jpg' alt='MATRIX City 5' loading='lazy'>
+<img class='art-img' src='/images/art-design/matrix-06.jpg' alt='MATRIX City 6' loading='lazy'>
+<img class='art-img' src='/images/art-design/matrix-07.jpg' alt='MATRIX City 7' loading='lazy'>
+<img class='art-img' src='/images/art-design/matrix-08.jpg' alt='MATRIX City 8' loading='lazy'>
+<img class='art-img' src='/images/art-design/matrix-09.jpg' alt='MATRIX City 9' loading='lazy'>
+<img class='art-img' src='/images/art-design/matrix-10.jpg' alt='MATRIX City 10' loading='lazy'>
+<img class='art-img' src='/images/art-design/matrix-11.jpg' alt='MATRIX City 11' loading='lazy'>
 
 ### April Palace
 
-<img class='art-img' src='images/art-design/april-01.jpg' alt='April Palace 1' loading='lazy'>
-<img class='art-img' src='images/art-design/april-02.jpg' alt='April Palace 2' loading='lazy'>
-<img class='art-img' src='images/art-design/april-03.jpg' alt='April Palace 3' loading='lazy'>
-<img class='art-img' src='images/art-design/april-04.jpg' alt='April Palace 4' loading='lazy'>
-<img class='art-img' src='images/art-design/april-05.jpg' alt='April Palace 5' loading='lazy'>
-<img class='art-img' src='images/art-design/april-06.jpg' alt='April Palace 6' loading='lazy'>
-<img class='art-img' src='images/art-design/april-07.jpg' alt='April Palace 7' loading='lazy'>
-<img class='art-img' src='images/art-design/april-08.jpg' alt='April Palace 8' loading='lazy'>
-<img class='art-img' src='images/art-design/april-09.jpg' alt='April Palace 9' loading='lazy'>
+<img class='art-img' src='/images/art-design/april-01.jpg' alt='April Palace 1' loading='lazy'>
+<img class='art-img' src='/images/art-design/april-02.jpg' alt='April Palace 2' loading='lazy'>
+<img class='art-img' src='/images/art-design/april-03.jpg' alt='April Palace 3' loading='lazy'>
+<img class='art-img' src='/images/art-design/april-04.jpg' alt='April Palace 4' loading='lazy'>
+<img class='art-img' src='/images/art-design/april-05.jpg' alt='April Palace 5' loading='lazy'>
+<img class='art-img' src='/images/art-design/april-06.jpg' alt='April Palace 6' loading='lazy'>
+<img class='art-img' src='/images/art-design/april-07.jpg' alt='April Palace 7' loading='lazy'>
+<img class='art-img' src='/images/art-design/april-08.jpg' alt='April Palace 8' loading='lazy'>
+<img class='art-img' src='/images/art-design/april-09.jpg' alt='April Palace 9' loading='lazy'>
 
 ### love to d
 
-<img class='art-img' src='images/art-design/love-01.jpg' alt='love to d 1 — inside Westminster Abbey' loading='lazy'>
-<img class='art-img' src='images/art-design/love-02.jpg' alt='love to d 2' loading='lazy'>
-<img class='art-img' src='images/art-design/love-03.jpg' alt='love to d 3' loading='lazy'>
-<img class='art-img' src='images/art-design/love-04.jpg' alt='love to d 4' loading='lazy'>
+<img class='art-img' src='/images/art-design/love-01.jpg' alt='love to d 1 — inside Westminster Abbey' loading='lazy'>
+<img class='art-img' src='/images/art-design/love-02.jpg' alt='love to d 2' loading='lazy'>
+<img class='art-img' src='/images/art-design/love-03.jpg' alt='love to d 3' loading='lazy'>
+<img class='art-img' src='/images/art-design/love-04.jpg' alt='love to d 4' loading='lazy'>
 
 ### Sea 5°S to 51°N
 
-<img class='art-img' src='images/art-design/sea-01.jpg' alt='Sea 5°S to 51°N 1' loading='lazy'>
-<img class='art-img' src='images/art-design/sea-02.jpg' alt='Sea 5°S to 51°N 2' loading='lazy'>
-<img class='art-img' src='images/art-design/sea-03.jpg' alt='Sea 5°S to 51°N 3' loading='lazy'>
-<img class='art-img' src='images/art-design/sea-04.jpg' alt='Sea 5°S to 51°N 4' loading='lazy'>
-<img class='art-img' src='images/art-design/sea-05.jpg' alt='Sea 5°S to 51°N 5' loading='lazy'>
-<img class='art-img' src='images/art-design/sea-06.jpg' alt='Sea 5°S to 51°N 6' loading='lazy'>
-<img class='art-img' src='images/art-design/sea-07.jpg' alt='Sea 5°S to 51°N 7' loading='lazy'>
-<img class='art-img' src='images/art-design/sea-08.jpg' alt='Sea 5°S to 51°N 8' loading='lazy'>
-<img class='art-img' src='images/art-design/sea-09.jpg' alt='Sea 5°S to 51°N 9' loading='lazy'>
-<img class='art-img' src='images/art-design/sea-10.jpg' alt='Sea 5°S to 51°N 10' loading='lazy'>
-<img class='art-img' src='images/art-design/sea-11.jpg' alt='Sea 5°S to 51°N 11' loading='lazy'>
+<img class='art-img' src='/images/art-design/sea-01.jpg' alt='Sea 5°S to 51°N 1' loading='lazy'>
+<img class='art-img' src='/images/art-design/sea-02.jpg' alt='Sea 5°S to 51°N 2' loading='lazy'>
+<img class='art-img' src='/images/art-design/sea-03.jpg' alt='Sea 5°S to 51°N 3' loading='lazy'>
+<img class='art-img' src='/images/art-design/sea-04.jpg' alt='Sea 5°S to 51°N 4' loading='lazy'>
+<img class='art-img' src='/images/art-design/sea-05.jpg' alt='Sea 5°S to 51°N 5' loading='lazy'>
+<img class='art-img' src='/images/art-design/sea-06.jpg' alt='Sea 5°S to 51°N 6' loading='lazy'>
+<img class='art-img' src='/images/art-design/sea-07.jpg' alt='Sea 5°S to 51°N 7' loading='lazy'>
+<img class='art-img' src='/images/art-design/sea-08.jpg' alt='Sea 5°S to 51°N 8' loading='lazy'>
+<img class='art-img' src='/images/art-design/sea-09.jpg' alt='Sea 5°S to 51°N 9' loading='lazy'>
+<img class='art-img' src='/images/art-design/sea-10.jpg' alt='Sea 5°S to 51°N 10' loading='lazy'>
+<img class='art-img' src='/images/art-design/sea-11.jpg' alt='Sea 5°S to 51°N 11' loading='lazy'>
 
 <style>
 .art-img {

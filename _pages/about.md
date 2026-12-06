@@ -25,9 +25,9 @@ I currently work in Hong Kong and Guangzhou ([MC2 lab](https://mc2-lab-hkust.net
 
 # 🔥 News
 - *2026.07*: &nbsp; We organised the first [RiCE Workshop](https://riceworkshop.github.io/) on 13 July at Central Saint Martins, University of the Arts London.<br>
-  <a href="https://lnkd.in/p/gBw_ryuP"><img src="images/rice-workshop-olga.jpg" alt="RiCE Workshop participants gathered for a group photo" width="800" height="533" loading="lazy" style="width:24%;height:auto;vertical-align:top;"></a> <a href="https://www.linkedin.com/posts/coreyford_it-was-fantastic-and-heart-warming-to-bring-activity-7484244884791521280-01vD"><img src="images/rice-workshop-corey.jpg" alt="Two presenters speaking to attendees at the RiCE Workshop" width="800" height="531" loading="lazy" style="width:24%;height:auto;vertical-align:top;"></a>
+  <a href="https://lnkd.in/p/gBw_ryuP"><img src="/images/rice-workshop-olga.jpg" alt="RiCE Workshop participants gathered for a group photo" width="800" height="533" loading="lazy" style="width:24%;height:auto;vertical-align:top;"></a> <a href="https://www.linkedin.com/posts/coreyford_it-was-fantastic-and-heart-warming-to-bring-activity-7484244884791521280-01vD"><img src="/images/rice-workshop-corey.jpg" alt="Two presenters speaking to attendees at the RiCE Workshop" width="800" height="531" loading="lazy" style="width:24%;height:auto;vertical-align:top;"></a>
 - *2026.06*: &nbsp; I gave oral presentations on *DesignerlyLoop* and *Dream the Dream* at ACM DIS 2026 in Singapore.<br>
-  <img src="images/dis-2026-presentation.jpg" alt="Anqi Wang presenting DesignerlyLoop at ACM DIS 2026 in Singapore" width="1678" height="1258" loading="lazy" style="width:24%;height:auto;vertical-align:top;">
+  <img src="/images/dis-2026-presentation.jpg" alt="Anqi Wang presenting DesignerlyLoop at ACM DIS 2026 in Singapore" width="1678" height="1258" loading="lazy" style="width:24%;height:auto;vertical-align:top;">
 - *2026.04*: &nbsp;🎉🎉 Our two papers, *DesignerlyLoop* and *Dream the Dream*, have been fully accepted to 🇸🇬DIS 2026. 
 - *2026.03*: &nbsp; Our *Reflection in Creative Experience (RiCE) Workshop* [[Website](https://riceworkshop.github.io/)] was accepted to 🇬🇧C&C (Creativity and Cognition) Conference 2026! 
 - *2026.03*: &nbsp;I served as an AC for the DiWP track at 🇸🇬DIS 2026. 
@@ -46,7 +46,7 @@ I currently work in Hong Kong and Guangzhou ([MC2 lab](https://mc2-lab-hkust.net
 
 # 📑 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/CogInstrument-teaser.png"><img src="images/CogInstrument-demo.gif" alt="CogInstrument turns a planning conversation into an editable graph, updates advice, and lets users review patterns to reuse across tasks." width="640" height="500"></picture></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="/images/CogInstrument-teaser.png"><img src="/images/CogInstrument-demo.gif" alt="CogInstrument turns a planning conversation into an editable graph, updates advice, and lets users review patterns to reuse across tasks." width="640" height="500"></picture></div></div>
 <div class='paper-box-text' markdown="1">
 
 **CogInstrument: Modeling Cognitive Processes for Bidirectional Human-LLM Alignment in Planning Tasks**
@@ -58,7 +58,7 @@ CogInstrument turns a user’s goals, preferences, and constraints into an edita
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/NexusAI-teaser.png"><img src="images/NexusAI-demo.gif" alt="NexusAI lets users enter a prompt, select and filter AI-generated ideas, decompose them into What, How, and Value fragments, and transform or recombine fragments and whole ideas." width="640" height="500"></picture></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="/images/NexusAI-teaser.png"><img src="/images/NexusAI-demo.gif" alt="NexusAI lets users enter a prompt, select and filter AI-generated ideas, decompose them into What, How, and Value fragments, and transform or recombine fragments and whole ideas." width="640" height="500"></picture></div></div>
 <div class='paper-box-text' markdown="1">
 
 **NexusAI: Enabling Design Space Exploration of Ideas through Cognitive Abstraction and Functional Decomposition**
@@ -69,7 +69,7 @@ Proposing Cognitive Abstraction (CA), an intermediate layer transforming monolit
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">DIS 26</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/DesignerlyLoop-teaser.png"><img src="images/DesignerlyLoop-demo.gif" alt="DesignerlyLoop shows a carbon-footprint design brief, the design canvas, and the AI reasoning a designer can refine and carry forward." width="640" height="500"></picture></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">DIS 26</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="/images/DesignerlyLoop-teaser.png"><img src="/images/DesignerlyLoop-demo.gif" alt="DesignerlyLoop shows a carbon-footprint design brief, the design canvas, and the AI reasoning a designer can refine and carry forward." width="640" height="500"></picture></div></div>
 <div class='paper-box-text' markdown="1">
 
 **DesignerlyLoop: Forming Design Intent through Curated Reasoning for Human-LLM Alignment**
@@ -82,7 +82,7 @@ DesignerlyLoop introduces curated reasoning through two connected canvases. Desi
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge">ACM CSUR</div><img src='images/CSUR.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge">ACM CSUR</div><img src='/images/CSUR.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Towards AI-Architecture Liberty: A Comprehensive Survey on Design and Generation of Virtual Architecture by Deep Learning**
@@ -95,7 +95,7 @@ This survey maps deep-learning methods for generating virtual architecture and c
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IUI 2026</div><img src='images/eye2recall-system.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IUI 2026</div><img src='/images/eye2recall-system.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Eye2Recall: Exploring the Design of Enhancing Reminiscence Activities via Eye Tracking-Based LLM-Powered Interaction Experience for Older Adults** 
@@ -108,7 +108,7 @@ Eye2Recall uses where older adults look in a photo to generate a spoken opening 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">DIS 26</div><img src='images/DIS26-teaser-lgbt.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">DIS 26</div><img src='/images/DIS26-teaser-lgbt.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Dream the Dream: Futuring Communication between Lgbtq+ and Cisgender Groups in Metaverse Space**
@@ -121,7 +121,7 @@ A design futuring workshop used speculative metaverse scenarios to examine barri
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ISEA 2026</div><img src='images/echoingstreams-system.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ISEA 2026</div><img src='/images/echoingstreams-system.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Echoing Streams: Constellating Calligraphic Ritual, Place and Data through Interactive Experience** 
@@ -134,7 +134,7 @@ Echoing Streams combines reconstructed terrain, live calligraphy, and responsive
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge">ICMI 2022</div><img src='images/ICMI22.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge">ICMI 2022</div><img src='/images/ICMI22.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Decentralized, not Dehumanized in the Metaverse: Bringing Utility to NFTs through Multimodal Interaction**
@@ -147,7 +147,7 @@ This Blue Sky paper proposes using people’s actions as inputs to generative NF
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CSCW 2025</div><img src='images/CSCW25Poster.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CSCW 2025</div><img src='/images/CSCW25Poster.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Pinning “Reflection” on the Agenda: Investigating Reflection in Human–LLM Co-Creation for Creative Coding**
@@ -160,7 +160,7 @@ This study examines how creative coders reflect while working with LLMs and iden
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge">ISEA 2024</div><img src='images/ISEA24.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge">ISEA 2024</div><img src='/images/ISEA24.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
 **PoEmotion: Generative Calligraphy Visualizing Emotion in Poems**
@@ -173,7 +173,7 @@ PoEmotion maps emotions detected in poems to generated Chinese calligraphy strok
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/Reflexa-teaserfig.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='/images/Reflexa-teaserfig.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Reflexa: Uncovering How LLM-Supported Reflection Scaffolding Reshapes Creativity in Creative Coding**
@@ -256,7 +256,7 @@ Research is only one part of how I think. Outside the lab, I keep a few long-run
 
 Travel is a long-term habit, not a break from work — I keep a travel memory map, Waymarks, of 51 places and 348 memories.
 
-<a href='/travel/'><img class='interest-photo' src='images/beyond-research/waymarks-cover.jpg' alt='Waymarks — my travel memory map' loading='lazy'></a>
+<a href='/travel/'><img class='interest-photo' src='/images/beyond-research/waymarks-cover.jpg' alt='Waymarks — my travel memory map' loading='lazy'></a>
 
 [All travel →](/travel/)
 
@@ -269,7 +269,7 @@ Travel is a long-term habit, not a break from work — I keep a travel memory ma
 
 Before HCI, I trained in architecture and design, and I still make things that are meant to be walked through, not just read.
 
-<a href='/art/'><img class='interest-photo' src='images/art-design/hyper-learning-01.jpg' alt='Hyper-Learning and Unlearning — a point-cloud scan of a room' loading='lazy'></a>
+<a href='/art/'><img class='interest-photo' src='/images/art-design/hyper-learning-01.jpg' alt='Hyper-Learning and Unlearning — a point-cloud scan of a room' loading='lazy'></a>
 
 [All art &amp; design →](/art/)
 
@@ -281,8 +281,8 @@ Before HCI, I trained in architecture and design, and I still make things that a
 ### 📚 Books
 
 <div class='photo-pair' markdown='0'>
-<a href='/books/#orientalism'><img src='images/beyond-research/orientalism-cover.jpg' alt='Orientalism by Edward W. Said, HKUST Library copy' loading='lazy'></a>
-<a href='/books/#orientalism'><img src='images/beyond-research/orientalism-contents.jpg' alt='Contents page of Orientalism' loading='lazy'></a>
+<a href='/books/#orientalism'><img src='/images/beyond-research/orientalism-cover.jpg' alt='Orientalism by Edward W. Said, HKUST Library copy' loading='lazy'></a>
+<a href='/books/#orientalism'><img src='/images/beyond-research/orientalism-contents.jpg' alt='Contents page of Orientalism' loading='lazy'></a>
 </div>
 
 *Orientalism* was the first book I borrowed at HKUST — I'm grateful I could read so many books by the sea.

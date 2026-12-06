@@ -14,66 +14,66 @@ A shelf in progress — my favorites from WeChat Reading, and the notes I argue 
 <div class='book-grid' markdown='0'>
 
 <div class='book-item'>
-<img src='images/beyond-research/books/red-book.jpg' alt='The Red Book by C. G. Jung' loading='lazy'>
+<img src='/images/beyond-research/books/red-book.jpg' alt='The Red Book by C. G. Jung' loading='lazy'>
 <span class='book-badge' style='color: #f08c00;'>Recent favorite</span>
 <p class='book-stat'>Most loved in the last 3 months</p>
 </div>
 
 <div class='book-item'>
-<img src='images/beyond-research/books/history-western-philosophy.jpg' alt='A History of Western Philosophy by Bertrand Russell' loading='lazy'>
+<img src='/images/beyond-research/books/history-western-philosophy.jpg' alt='A History of Western Philosophy by Bertrand Russell' loading='lazy'>
 <span class='book-badge' style='color: #f08c00;'>Re-read for years</span>
 <p class='book-stat'>Reading it for 2 years</p>
 </div>
 
 <div class='book-item'>
-<img src='images/beyond-research/books/solaris.jpg' alt='Solaris by Stanisław Lem' loading='lazy'>
+<img src='/images/beyond-research/books/solaris.jpg' alt='Solaris by Stanisław Lem' loading='lazy'>
 <span class='book-badge' style='color: #e64980;'>Most immersive</span>
 <p class='book-stat'>3 hours in one sitting</p>
 </div>
 
 <div class='book-item'>
-<img src='images/beyond-research/books/contemporary-political-philosophy.jpg' alt='Contemporary Political Philosophy by Will Kymlicka' loading='lazy'>
+<img src='/images/beyond-research/books/contemporary-political-philosophy.jpg' alt='Contemporary Political Philosophy by Will Kymlicka' loading='lazy'>
 <span class='book-badge' style='color: #fa5252;'>Read past midnight</span>
 <p class='book-stat'>Read after 11 pm</p>
 </div>
 
 <div class='book-item'>
-<img src='images/beyond-research/books/eichmann-in-jerusalem.jpg' alt='Eichmann in Jerusalem by Hannah Arendt' loading='lazy'>
+<img src='/images/beyond-research/books/eichmann-in-jerusalem.jpg' alt='Eichmann in Jerusalem by Hannah Arendt' loading='lazy'>
 <span class='book-badge' style='color: #e64980;'>First book here</span>
 <p class='book-stat'>First read · 23 Nov 2024</p>
 </div>
 
 <div class='book-item'>
-<img src='images/beyond-research/books/story-of-the-lost-child.webp' alt='The Story of the Lost Child by Elena Ferrante' loading='lazy'>
+<img src='/images/beyond-research/books/story-of-the-lost-child.webp' alt='The Story of the Lost Child by Elena Ferrante' loading='lazy'>
 <span class='book-badge' style='color: #9775fa;'>Favorite social novel</span>
 <p class='book-stat'>14 hours read</p>
 </div>
 
 <div class='book-item'>
-<img src='images/beyond-research/books/conversations-with-god.jpg' alt='Conversations with God, Book 1 by Neale Donald Walsch' loading='lazy'>
+<img src='/images/beyond-research/books/conversations-with-god.jpg' alt='Conversations with God, Book 1 by Neale Donald Walsch' loading='lazy'>
 <span class='book-badge' style='color: #e64980;'>Most shared</span>
 <p class='book-stat'>Shared the most</p>
 </div>
 
 <div class='book-item'>
-<img src='images/beyond-research/books/patriarchy-and-capitalism.jpg' alt='Patriarchy and Capitalism by Chizuko Ueno' loading='lazy'>
+<img src='/images/beyond-research/books/patriarchy-and-capitalism.jpg' alt='Patriarchy and Capitalism by Chizuko Ueno' loading='lazy'>
 <span class='book-badge' style='color: #9775fa;'>Most co-read</span>
 <p class='book-stat'>6 friends also reading</p>
 </div>
 
 <div class='book-item'>
-<img class='book-cover-contain' src='images/beyond-research/books/qi-ben-yu-shen-hua.webp' alt='气本与神化 by Yang Lihua' loading='lazy'>
+<img class='book-cover-contain' src='/images/beyond-research/books/qi-ben-yu-shen-hua.webp' alt='气本与神化 by Yang Lihua' loading='lazy'>
 <span class='book-badge' style='color: #9775fa;'>Hidden gem</span>
 <p class='book-stat'>Only 1,587 readers</p>
 </div>
 
 <div class='book-item'>
-<img src='images/beyond-research/books/siddhartha.jpg' alt='Siddhartha by Hermann Hesse' loading='lazy'>
+<img src='/images/beyond-research/books/siddhartha.jpg' alt='Siddhartha by Hermann Hesse' loading='lazy'>
 </div>
 
 </div>
 
-<img src='images/beyond-research/books-stack.jpg' alt='A stack of books, Simone de Beauvoir on top' loading='lazy' style='max-width: 320px; width: 100%; border-radius: 8px;'>
+<img src='/images/beyond-research/books-stack.jpg' alt='A stack of books, Simone de Beauvoir on top' loading='lazy' style='max-width: 320px; width: 100%; border-radius: 8px;'>
 
 *Each stuff constitutes my sense of safety.*
 
@@ -87,13 +87,13 @@ Click a cover above to jump to its note. Each note starts with what the book is 
 
 **First book I borrowed at HKUST.**
 
-<img src='images/beyond-research/orientalism-cover.jpg' alt='Orientalism by Edward W. Said, HKUST Library copy' loading='lazy' style='max-width: 320px; width: 100%; border-radius: 8px;'>
+<img src='/images/beyond-research/orientalism-cover.jpg' alt='Orientalism by Edward W. Said, HKUST Library copy' loading='lazy' style='max-width: 320px; width: 100%; border-radius: 8px;'>
 
 The first book I borrowed from HKUST when I arrived in Hong Kong. I'm really grateful I could read so many books by the sea.
 
 Said's question — how the West imagines the East, and how that imagining becomes knowledge — is the one I keep coming back to in my own work on representation.
 
-<img src='images/beyond-research/orientalism-contents.jpg' alt='Contents page of Orientalism' loading='lazy' style='max-width: 320px; width: 100%; border-radius: 8px;'>
+<img src='/images/beyond-research/orientalism-contents.jpg' alt='Contents page of Orientalism' loading='lazy' style='max-width: 320px; width: 100%; border-radius: 8px;'>
 
 <span class='anchor' id='red-book'></span>
 
