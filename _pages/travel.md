@@ -1,5 +1,6 @@
 ---
 permalink: /travel/
+published: false
 title: "Travel"
 excerpt: "Waymarks — a travel memory map of 51 places and 348 memories."
 author_profile: true

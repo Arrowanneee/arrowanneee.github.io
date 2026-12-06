@@ -256,9 +256,7 @@ Research is only one part of how I think. Outside the lab, I keep a few long-run
 
 Travel is a long-term habit, not a break from work — I keep a travel memory map, Waymarks, of 51 places and 348 memories.
 
-<a href='/travel/'><img class='interest-photo' src='/images/beyond-research/waymarks-cover.jpg' alt='Waymarks — my travel memory map' loading='lazy'></a>
-
-[All travel →](/travel/)
+<img class='interest-photo' src='/images/beyond-research/waymarks-cover.jpg' alt='Waymarks — my travel memory map' loading='lazy'>
 
 
 </div>
