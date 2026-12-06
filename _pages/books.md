@@ -7,68 +7,76 @@ redirect_from:
   - /books.html
 ---
 
-A shelf in progress — my favorites from WeChat Reading, and the notes I argue with when I design.
-
 ## My favorites
 
 <div class='book-grid' markdown='0'>
 
 <div class='book-item'>
 <img src='/images/beyond-research/books/red-book.jpg' alt='The Red Book by C. G. Jung' loading='lazy'>
+<p class='book-title'>The Red Book — C. G. Jung</p>
 <span class='book-badge' style='color: #f08c00;'>Recent favorite</span>
 <p class='book-stat'>Most loved in the last 3 months</p>
 </div>
 
 <div class='book-item'>
 <img src='/images/beyond-research/books/history-western-philosophy.jpg' alt='A History of Western Philosophy by Bertrand Russell' loading='lazy'>
+<p class='book-title'>A History of Western Philosophy — Bertrand Russell</p>
 <span class='book-badge' style='color: #f08c00;'>Re-read for years</span>
 <p class='book-stat'>Reading it for 2 years</p>
 </div>
 
 <div class='book-item'>
 <img src='/images/beyond-research/books/solaris.jpg' alt='Solaris by Stanisław Lem' loading='lazy'>
+<p class='book-title'>Solaris — Stanisław Lem</p>
 <span class='book-badge' style='color: #e64980;'>Most immersive</span>
 <p class='book-stat'>3 hours in one sitting</p>
 </div>
 
 <div class='book-item'>
 <img src='/images/beyond-research/books/contemporary-political-philosophy.jpg' alt='Contemporary Political Philosophy by Will Kymlicka' loading='lazy'>
+<p class='book-title'>Contemporary Political Philosophy — Will Kymlicka</p>
 <span class='book-badge' style='color: #fa5252;'>Read past midnight</span>
 <p class='book-stat'>Read after 11 pm</p>
 </div>
 
 <div class='book-item'>
 <img src='/images/beyond-research/books/eichmann-in-jerusalem.jpg' alt='Eichmann in Jerusalem by Hannah Arendt' loading='lazy'>
+<p class='book-title'>Eichmann in Jerusalem — Hannah Arendt</p>
 <span class='book-badge' style='color: #e64980;'>First book here</span>
 <p class='book-stat'>First read · 23 Nov 2024</p>
 </div>
 
 <div class='book-item'>
 <img src='/images/beyond-research/books/story-of-the-lost-child.webp' alt='The Story of the Lost Child by Elena Ferrante' loading='lazy'>
+<p class='book-title'>The Story of the Lost Child — Elena Ferrante</p>
 <span class='book-badge' style='color: #9775fa;'>Favorite social novel</span>
 <p class='book-stat'>14 hours read</p>
 </div>
 
 <div class='book-item'>
 <img src='/images/beyond-research/books/conversations-with-god.jpg' alt='Conversations with God, Book 1 by Neale Donald Walsch' loading='lazy'>
+<p class='book-title'>Conversations with God, Book 1 — Neale Donald Walsch</p>
 <span class='book-badge' style='color: #e64980;'>Most shared</span>
 <p class='book-stat'>Shared the most</p>
 </div>
 
 <div class='book-item'>
 <img src='/images/beyond-research/books/patriarchy-and-capitalism.jpg' alt='Patriarchy and Capitalism by Chizuko Ueno' loading='lazy'>
+<p class='book-title'>Patriarchy and Capitalism — Chizuko Ueno</p>
 <span class='book-badge' style='color: #9775fa;'>Most co-read</span>
 <p class='book-stat'>6 friends also reading</p>
 </div>
 
 <div class='book-item'>
 <img class='book-cover-contain' src='/images/beyond-research/books/qi-ben-yu-shen-hua.webp' alt='气本与神化 by Yang Lihua' loading='lazy'>
+<p class='book-title'>气本与神化 — 杨立华</p>
 <span class='book-badge' style='color: #9775fa;'>Hidden gem</span>
 <p class='book-stat'>Only 1,587 readers</p>
 </div>
 
 <div class='book-item'>
 <img src='/images/beyond-research/books/siddhartha.jpg' alt='Siddhartha by Hermann Hesse' loading='lazy'>
+<p class='book-title'>Siddhartha — Hermann Hesse</p>
 </div>
 
 </div>
@@ -161,21 +169,12 @@ How a culture orders what it can see. My starting question when I read it: who g
 
 Enlightenment promised to free us from myth by making everything calculable — and then calculation became its own myth. I keep this beside my AI work: optimisation is not neutral, it is a worldview.
 
-<span class='anchor' id='the-second-sex'></span>
-
-## *The Second Sex* — Simone de Beauvoir
-
-Beauvoir's question — how a subject is made into an Other — is the one I bring to products made "for women": smaller, pinker, pricier. The design decision is never just aesthetic.
-
 <span class='anchor' id='escape-from-freedom'></span>
 
 ## *Escape from Freedom* — Erich Fromm
 
 Freedom is not just having choices, it is bearing them. I think about this when AI offers to choose for us: what do we lose when we stop choosing?
 
----
-
-More books to come — this shelf grows with my quarterly reading list.
 
 <style>
 .book-grid {
@@ -215,5 +214,12 @@ More books to come — this shelf grows with my quarterly reading list.
   color: #666;
   text-align: center;
   margin: 0.25rem 0 0 0;
+}
+.book-title {
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-align: center;
+  margin: 0.4rem 0 0 0;
+  line-height: 1.35;
 }
 </style>
