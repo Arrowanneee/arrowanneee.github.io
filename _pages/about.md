@@ -435,7 +435,6 @@ Before HCI, I trained in architecture and design, and I still make things that a
   });
 })();
 </script>
-</div>
 
 <style>
 .interest-grid {
