@@ -9,11 +9,9 @@ redirect_from:
 
 With 3+y experience, I work with various stakeholders. From architectural design and research to product design and HCI research. Presentation is my destiny, storytelling is my daily routine.
 
+---
 
-## Art and Design Projects
-
-### Hyper-Learning and Unlearning
-
+## Hyper-Learning and Unlearning
 
 <img class='art-img' src='/images/art-design/hyper-learning-01.jpg' alt='Chapter 1 — a point-cloud scan of a room, two people, one holding a glowing phone' loading='lazy'>
 
@@ -27,11 +25,11 @@ With 3+y experience, I work with various stakeholders. From architectural design
 
 <img class='art-img' src='/images/art-design/hyper-learning-07.jpg' alt='Chapter 4, page 24 — Mapping in the Architecture Learning: Video Showing Venue' loading='lazy'>
 
-
 <img class='art-img' src='/images/art-design/hyper-learning-05.jpg' alt='Chapter 4, page 23 — Mapping in the Architecture Learning: Virtual Media, a dark London map covered in thumbnails' loading='lazy'>
 
-### Hierarchy and Deviation
+---
 
+## Hierarchy and Deviation
 
 <img class='art-img' src='/images/art-design/hierarchy-01.png' alt='Interior view looking up through a circular opening, a bright magenta beam, a white sculptural figure' loading='lazy'>
 
@@ -44,7 +42,6 @@ With 3+y experience, I work with various stakeholders. From architectural design
 ---
 
 ## Photography
-
 
 ### Mundane &amp; Fluttering
 
@@ -59,7 +56,6 @@ With 3+y experience, I work with various stakeholders. From architectural design
 <img class='art-img' src='/images/art-design/mundane-09.jpg' alt='Mundane and Fluttering 9' loading='lazy'>
 
 ### Shadowy &amp; Indistinct
-
 
 <img class='art-img' src='/images/art-design/shadowy-01.jpg' alt='Shadowy and Indistinct 1' loading='lazy'>
 <img class='art-img' src='/images/art-design/shadowy-02.jpg' alt='Shadowy and Indistinct 2' loading='lazy'>
@@ -111,6 +107,8 @@ With 3+y experience, I work with various stakeholders. From architectural design
 <img class='art-img' src='/images/art-design/sea-09.jpg' alt='Sea 5°S to 51°N 9' loading='lazy'>
 <img class='art-img' src='/images/art-design/sea-10.jpg' alt='Sea 5°S to 51°N 10' loading='lazy'>
 <img class='art-img' src='/images/art-design/sea-11.jpg' alt='Sea 5°S to 51°N 11' loading='lazy'>
+
+---
 
 <style>
 .art-img {
