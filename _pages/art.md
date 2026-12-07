@@ -10,7 +10,7 @@ redirect_from:
 
 <div class="art-grid">
   <a class="art-tile" href="/art/hyper-learning-and-unlearning/">
-    <img src="/images/art-design/hyper-learning-01.jpg" alt="Hyper-Learning and Unlearning" loading="lazy">
+    <img src="/images/art-design/hyper-learning-eye.jpg" alt="Hyper-Learning and Unlearning" loading="lazy">
     <span>Hyper-Learning and Unlearning</span>
   </a>
   <a class="art-tile" href="/art/hierarchy-and-deviation/">
