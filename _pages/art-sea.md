@@ -1,26 +1,26 @@
 ---
 permalink: /art/sea-5s-to-51n/
-title: "Sea Latitudes"
-excerpt: "Photography — Sea Latitudes."
+title: "Northward"
+excerpt: "Photography — Northward."
 author_profile: false
 layout: art
 ---
 
 <div class="art-head">
-  <h1 class="art-title">Sea Latitudes</h1>
+  <h1 class="art-title">Northward</h1>
 </div>
 
 <div class="art-media">
   <figure>
-    <img src="/images/art-design/sea-01.jpg" alt="Sea Latitudes 1" loading="lazy">
+    <img src="/images/art-design/sea-01.jpg" alt="Northward 1" loading="lazy">
   </figure>
 
   <figure>
-    <img src="/images/art-design/sea-09.jpg" alt="Sea Latitudes 9" loading="lazy">
+    <img src="/images/art-design/sea-09.jpg" alt="Northward 9" loading="lazy">
   </figure>
 
   <figure>
-    <img src="/images/art-design/sea-11.jpg" alt="Sea Latitudes 11" loading="lazy">
+    <img src="/images/art-design/sea-11.jpg" alt="Northward 11" loading="lazy">
   </figure>
 </div>
 
