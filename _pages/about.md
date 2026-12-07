@@ -278,6 +278,8 @@ Before HCI, I trained in architecture and design, and I still make things that a
 
 ### 📚 Books
 
+I read to think.
+
 <div class='photo-pair' markdown='0'>
 <a href='/books/#orientalism'><img src='/images/beyond-research/orientalism-cover.jpg' alt='Orientalism by Edward W. Said, HKUST Library copy' loading='lazy'></a>
 <a href='/books/#orientalism'><img src='/images/beyond-research/orientalism-contents.jpg' alt='Contents page of Orientalism' loading='lazy'></a>
