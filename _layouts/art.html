@@ -22,16 +22,10 @@
   .art-top a:hover { color: #fff; }
   .art-mark { font-weight: 600; }
 
-  /* signature pink-orange disc, fixed at viewport centre (Cargo) */
-  .art-disc { position: fixed; left: 50%; top: 50%; width: 50px; height: 50px;
-    margin: -25px 0 0 -25px; border-radius: 50%; z-index: 40; pointer-events: none;
-    background: radial-gradient(circle at 35% 35%, #ffc46b, #ff7a3d 45%, #ff4d6d 78%, #b32e5e);
-    opacity: .8; mix-blend-mode: screen; }
-
   .art-main { padding-top: 72px; }
 
   /* ---- index grid ---- */
-  .art-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: #1d1d1d; }
+  .art-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: #000; }
   .art-tile { display: block; background: #000; }
   .art-tile:hover { text-decoration: none; }
   .art-tile img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
@@ -73,7 +67,6 @@
 </style>
 </head>
 <body>
-<div class="art-disc" aria-hidden="true"></div>
 <header class="art-top">
   <a class="art-mark" href="/">Anqi Wang</a>
   {% if page.url != "/art/" %}<a href="/art/">&larr; Art &amp; Design</a>{% endif %}

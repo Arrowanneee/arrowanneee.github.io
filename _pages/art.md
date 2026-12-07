@@ -24,12 +24,12 @@ redirect_from:
 
 <div class="art-grid">
   <a class="art-tile" href="/art/mundane-and-fluttering/">
-    <img src="/images/art-design/mundane-01.jpg" alt="Mundane &amp; Fluttering" loading="lazy">
-    <span>Mundane &amp; Fluttering</span>
+    <img src="/images/art-design/mundane-01.jpg" alt="Ordinary Days" loading="lazy">
+    <span>Ordinary Days</span>
   </a>
   <a class="art-tile" href="/art/shadowy-and-indistinct/">
-    <img src="/images/art-design/shadowy-02.jpg" alt="Shadowy &amp; Indistinct" loading="lazy">
-    <span>Shadowy &amp; Indistinct</span>
+    <img src="/images/art-design/shadowy-02.jpg" alt="Dark Water" loading="lazy">
+    <span>Dark Water</span>
   </a>
   <a class="art-tile" href="/art/matrix-city/">
     <img src="/images/art-design/matrix-01.jpg" alt="MATRIX City" loading="lazy">
@@ -40,12 +40,12 @@ redirect_from:
     <span>April Palace</span>
   </a>
   <a class="art-tile" href="/art/love-to-d/">
-    <img src="/images/art-design/love-02.jpg" alt="love to d" loading="lazy">
-    <span>love to d</span>
+    <img src="/images/art-design/love-02.jpg" alt="To D" loading="lazy">
+    <span>To D</span>
   </a>
   <a class="art-tile" href="/art/sea-5s-to-51n/">
-    <img src="/images/art-design/sea-01.jpg" alt="Sea 5&deg;S to 51&deg;N" loading="lazy">
-    <span>Sea 5&deg;S to 51&deg;N</span>
+    <img src="/images/art-design/sea-01.jpg" alt="Sea Latitudes" loading="lazy">
+    <span>Sea Latitudes</span>
   </a>
 </div>
 
