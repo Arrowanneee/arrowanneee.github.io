@@ -17,14 +17,15 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Ph.D. candidate in Human-Computer Interaction (HCI) field across AI, cognition, and design, at the Hong Kong University of Science and Technology, under the supervision of professor [Pan Hui](https://panhui.people.ust.hk/publications.html) and [David Yip](https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/YIP-DavidKeiMan/daveyip). 
+I am a Ph.D. candidate in the Human-Computer Interaction (HCI) field across AI, cognition, and design at the Hong Kong University of Science and Technology, under the supervision of Professor [Pan Hui](https://panhui.people.ust.hk/publications.html) and [David Yip](https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/YIP-DavidKeiMan/daveyip). 
 
-My research focuses on human-AI collaboration, AI-supported creativity, always inspired by my interdisciplinary design background. I investigate how AI systems can interpret evolving human intent and how interaction design can enable people to steer AI reasoning and generation. My research work has published in venues such as ACM CSUR/DIS/CSCW/MM/IUI/ICMI. <!-- My art and design work has been featured in exhibitions such as Chinese CHI, the NTU Art Exhibition, the Johan Verbeke International Exhibition. -->
+My research focuses on human-AI collaboration and AI-supported creativity, always inspired by my interdisciplinary design background. I investigate how AI systems can interpret evolving human intent and how interaction design can enable people to steer AI reasoning and generation. My research work has been published in venues such as ACM CSUR/DIS/CSCW/MM/IUI/ICMI. <!-- My art and design work has been featured in exhibitions such as Chinese CHI, the NTU Art Exhibition, and the Johan Verbeke International Exhibition. -->
 I currently work in Hong Kong and Guangzhou ([MC2 lab](https://mc2-lab-hkust.netlify.app/)). 
 
 
 # 🔥 News
-- *2026.07*: &nbsp; We organised the first [RiCE Workshop](https://riceworkshop.github.io/) on 13 July at Central Saint Martins, University of the Arts London.<br>
+- *2026.12*: &nbsp;🎉🎉 Our three papers were accepted to 🇺🇸CHI 2027. 
+- *2026.07*: &nbsp; We organized the first [RiCE Workshop](https://riceworkshop.github.io/) on 13 July at Central Saint Martins, University of the Arts London.<br>
   <a href="https://lnkd.in/p/gBw_ryuP"><img src="/images/rice-workshop-olga.jpg" alt="RiCE Workshop participants gathered for a group photo" width="800" height="533" loading="lazy" style="width:24%;height:auto;vertical-align:top;"></a> <a href="https://www.linkedin.com/posts/coreyford_it-was-fantastic-and-heart-warming-to-bring-activity-7484244884791521280-01vD"><img src="/images/rice-workshop-corey.jpg" alt="Two presenters speaking to attendees at the RiCE Workshop" width="800" height="531" loading="lazy" style="width:24%;height:auto;vertical-align:top;"></a>
 - *2026.06*: &nbsp; I gave oral presentations on *DesignerlyLoop* and *Dream the Dream* at ACM DIS 2026 in Singapore.<br>
   <img src="/images/dis-2026-presentation.jpg" alt="Anqi Wang presenting DesignerlyLoop at ACM DIS 2026 in Singapore" width="1678" height="1258" loading="lazy" style="width:24%;height:auto;vertical-align:top;">
@@ -32,7 +33,7 @@ I currently work in Hong Kong and Guangzhou ([MC2 lab](https://mc2-lab-hkust.net
 - *2026.03*: &nbsp; Our *Reflection in Creative Experience (RiCE) Workshop* [[Website](https://riceworkshop.github.io/)] was accepted to 🇬🇧C&C (Creativity and Cognition) Conference 2026! 
 - *2026.03*: &nbsp;I served as an AC for the DiWP track at 🇸🇬DIS 2026. 
 - *2026.02*: &nbsp;🎉🎉 *Echoing Streams* was accepted to 🇦🇪ISEA 2026!  
-- *2025.12*: &nbsp;🎉🎉 *Eye2Recall* was accepted to 🇨🇾IUI 2026!  <!-- The conference will hold in Paphos, Cyprus (a beautiful island country in the eastern Mediterranean) on March 23-26, 2026.-->
+- *2025.12*: &nbsp;🎉🎉 *Eye2Recall* was accepted to 🇨🇾IUI 2026!  <!-- The conference will be held in Paphos, Cyprus (a beautiful island country in the eastern Mediterranean) on March 23-26, 2026.-->
 - *2025.10*: I demonstrated our work *Pinning “Reflection” on the Agenda* at CSCW ’25 in 🇳🇴Bergen, Norway!
 - *2025.06*: &nbsp;As the *curatorial executive* of MC2 curatorial team, I organised, prepared, and curated the world's first exhibition of Extended Reality x AI - *[Surreality (幻实之境)](https://www.facebook.com/HKUSTGZINFH/posts/-surreality-a-glimpse-into-the-fusion-of-the-real-virtualhkust-guangzhou-proudly/748482837700433/)*. The exhibition is open to the public and is on display at 🇨🇳HKUST (GZ) in China from 26 June - 26 August. 
 - *2025.06*: &nbsp;🎉🎉 *Pinning “Reflection” on the Agenda* was accepted to 🇳🇴CSCW 2025 (Poster Track)!
@@ -46,10 +47,10 @@ I currently work in Hong Kong and Guangzhou ([MC2 lab](https://mc2-lab-hkust.net
 
 # 📑 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="/images/CogInstrument-teaser.png"><img src="/images/CogInstrument-demo.gif" alt="CogInstrument turns a planning conversation into an editable graph, updates advice, and lets users review patterns to reuse across tasks." width="640" height="500"></picture></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 27</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="/images/CogInstrument-teaser.png"><img src="/images/CogInstrument-demo.gif" alt="CogInstrument turns a planning conversation into an editable graph, updates advice, and lets users review patterns to reuse across tasks." width="640" height="500"></picture></div></div>
 <div class='paper-box-text' markdown="1">
 
-**CogInstrument: Modeling Cognitive Processes for Bidirectional Human-LLM Alignment in Planning Tasks**
+**CogInstrument: Making Causal Dependencies Manipulable for Human–LLM Alignment in Planning**
 
 **[Anqi Wang](https://arrowanneee.github.io/)**, [Dongyijie Primo Pan](https://primopan.github.io/about/), [Xin Tong](https://cma.hkust-gz.edu.cn/faculty-regular/tong-xin/), [Pan Hui](https://panhui.people.ust.hk/) \| [ArXiv](https://arxiv.org/abs/2604.10587)
 
