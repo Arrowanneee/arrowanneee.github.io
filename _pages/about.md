@@ -76,7 +76,7 @@ L. Luo, **A. Wang**, M. Zhou, J. Zhu, J. Cai, A. Yu, P. Hui \| [ArXiv](https://a
 
 **Characterizing LLM-Based Family Education through the Lens of Activity Theory: A Scoping Review of the HCI Literature**
 
-L. Luo, Y. Liang, J. Cai, **A. Wang**, D. P. Pan, M. Zhou, C. Yu, P. Hui
+L. Luo, Y. Liang, J. Cai, **A. Wang**, D. P. Pan, M. Zhou, C. Yu, P. Hui \| [ArXiv](https://arxiv.org/abs/2609.28886)
 
 This scoping review synthesizes 52 studies selected from 6,540 records across 19 HCI venues. We identify six categories of educational goals and four ways LLMs mediate family learning, revealing research gaps in long-term personalization, parental workload, and family governance of AI.
 
