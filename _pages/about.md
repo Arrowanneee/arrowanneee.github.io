@@ -95,7 +95,7 @@ Through a three-week participatory design workshop, we explore how people interp
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="/images/NexusAI-teaser.png"><img src="/images/NexusAI-demo.gif" alt="NexusAI lets users enter a prompt, select and filter AI-generated ideas, decompose them into What, How, and Value fragments, and transform or recombine fragments and whole ideas." width="640" height="500"></picture></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="/images/NexusAI-teaser.png"><img referrerpolicy="no-referrer" src="https://anqi-wang-portfolio.pages.dev/media/nexusai-chi27-context-tour-v2.webp" alt="NexusAI lets users enter a prompt, select and filter AI-generated ideas, decompose them into What, How, and Value fragments, and transform or recombine fragments and whole ideas." width="1024" height="768"></picture></div></div>
 <div class='paper-box-text' markdown="1">
 
 **NexusAI: Surporting Design Space Exploration of Ideas through Cognitive Abstraction**
