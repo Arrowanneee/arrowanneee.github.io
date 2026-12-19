@@ -62,7 +62,7 @@ CogInstrument turns a user’s goals, preferences, and constraints into an edita
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="/images/NexusAI-teaser.png"><img src="/images/NexusAI-demo.gif" alt="NexusAI lets users enter a prompt, select and filter AI-generated ideas, decompose them into What, How, and Value fragments, and transform or recombine fragments and whole ideas." width="640" height="500"></picture></div></div>
 <div class='paper-box-text' markdown="1">
 
-**NexusAI: Enabling Design Space Exploration of Ideas through Cognitive Abstraction and Functional Decomposition**
+**NexusAI: Surporting Design Space Exploration of Ideas through Cognitive Abstraction**
 
 **[Anqi Wang](https://arrowanneee.github.io/)**, Bingqian Wang, Huiyang Chen, Keqing Jiao, Lei Han, [Xin Tong](https://cma.hkust-gz.edu.cn/faculty-regular/tong-xin/), [Pan Hui](https://panhui.people.ust.hk/) \| [ArXiv](https://arxiv.org/abs/2604.10575)
 
