@@ -47,7 +47,7 @@ I currently work in Hong Kong and Guangzhou ([MC2 lab](https://mc2-lab-hkust.net
 
 # 📑 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 27</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="/images/CogInstrument-teaser.png"><img src="/images/CogInstrument-demo.gif" alt="CogInstrument turns a planning conversation into an editable graph, updates advice, and lets users review patterns to reuse across tasks." width="640" height="500"></picture></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2027 · Accepted</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="/images/CogInstrument-teaser.png"><img src="/images/CogInstrument-demo.gif" alt="CogInstrument turns a planning conversation into an editable graph, updates advice, and lets users review patterns to reuse across tasks." width="640" height="500"></picture></div></div>
 <div class='paper-box-text' markdown="1">
 
 **CogInstrument: Making Causal Dependencies Manipulable for Human–LLM Alignment in Planning**
@@ -55,6 +55,42 @@ I currently work in Hong Kong and Guangzhou ([MC2 lab](https://mc2-lab-hkust.net
 **[Anqi Wang](https://arrowanneee.github.io/)**, [Dongyijie Primo Pan](https://primopan.github.io/about/), [Xin Tong](https://cma.hkust-gz.edu.cn/faculty-regular/tong-xin/), [Pan Hui](https://panhui.people.ust.hk/) \| [ArXiv](https://arxiv.org/abs/2604.10587)
 
 CogInstrument turns a user’s goals, preferences, and constraints into an editable dependency graph. Users can review which decisions a change affects and choose which reasoning patterns to carry into another task.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CSCW · Minor Revision</div><img src="/images/ParaTutor.jpg" alt="A parent asks a guiding question as a child models a train and bridge problem with bars." width="1100" height="880"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**ParaTutor: LLM Mediated Parent Child Tutoring through Role Separated Scaffolding Interface in Real Time**
+
+L. Luo, **A. Wang**, M. Zhou, J. Zhu, J. Cai, A. Yu, P. Hui \| [ArXiv](https://arxiv.org/abs/2606.18030)
+
+**How can AI help parents teach without taking over?** ParaTutor introduces role-separated scaffolding through a multi-agent LLM system that coordinates who receives what support and when. It equips parents with adaptive teaching strategies while helping children visualize and reason through math problems independently. In a study with 23 parent–child pairs, children engaged more actively with word problems, and shared diagrams helped parents and children understand the problems together.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2027 · Accepted</div><img src="/images/FamilyEducation.jpg" alt="A child and parent follow the same fox from a picture book into an AI conversation." width="1100" height="880"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Characterizing LLM-Based Family Education through the Lens of Activity Theory: A Scoping Review of the HCI Literature**
+
+L. Luo, Y. Liang, J. Cai, **A. Wang**, D. P. Pan, M. Zhou, C. Yu, P. Hui
+
+This scoping review synthesizes 52 studies selected from 6,540 records across 19 HCI venues. We identify six categories of educational goals and four ways LLMs mediate family learning, revealing research gaps in long-term personalization, parental workload, and family governance of AI.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2027 · Accepted</div><img src="/images/HumanAnimalHeritage.jpg" alt="A workshop storyboard reinterprets a painted encounter between a woman and a cat." width="1100" height="880"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Participatory Design for Cultural Heritage Interpretation: Envisioning Interactive Experiences for Historical Human–Animal Relationships**
+
+L. Han, W. She, X. Hu, S. Liu, J.-Q. Shi, X. Liu, **A. Wang**, D. Yip
+
+Through a three-week participatory design workshop, we explore how people interpret historical human–animal relationships and translate diverse understandings of cultural heritage into interactive experiences.
 
 </div>
 </div>
