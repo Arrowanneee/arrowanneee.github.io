@@ -59,7 +59,7 @@ CogInstrument turns a user’s goals, preferences, and constraints into an edita
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CSCW · Minor Revision</div><img src="/images/ParaTutor.jpg" alt="A parent asks a guiding question as a child models a train and bridge problem with bars." width="1100" height="880"></div></div>
+<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge" style="position:static;display:inline-block;margin:0 0 .4em">CSCW · Minor Revision</div><img src="/images/ParaTutor.jpg" alt="A main agent uses shared state to coordinate tutoring prompts for parents and visual models for children." width="1672" height="941"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **ParaTutor: LLM Mediated Parent Child Tutoring through Role Separated Scaffolding Interface in Real Time**
@@ -71,7 +71,7 @@ L. Luo, **A. Wang**, M. Zhou, J. Zhu, J. Cai, A. Yu, P. Hui \| [ArXiv](https://a
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2027</div><img src="/images/FamilyEducation.jpg" alt="A child and parent follow the same fox from a picture book into an AI conversation." width="1100" height="880"></div></div>
+<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge" style="position:static;display:inline-block;margin:0 0 .4em">CHI 2027</div><img src="/images/FamilyEducation.jpg" alt="A magnifying glass represents an activity theory review of HCI literature on families learning with LLMs." width="1672" height="941"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Characterizing LLM-Based Family Education through the Lens of Activity Theory: A Scoping Review of the HCI Literature**
@@ -83,7 +83,7 @@ This scoping review synthesizes 52 studies selected from 6,540 records across 19
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2027</div><img src="/images/HumanAnimalHeritage.jpg" alt="A workshop storyboard reinterprets a painted encounter between a woman and a cat." width="1100" height="880"></div></div>
+<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge" style="position:static;display:inline-block;margin:0 0 .4em">CHI 2027</div><img src="/images/HumanAnimalHeritage.jpg" alt="Workshop participants interpret a painting of a woman and a cat and sketch an interaction from the cat’s perspective." width="1672" height="941"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Participatory Design for Cultural Heritage Interpretation: Envisioning Interactive Experiences for Historical Human–Animal Relationships**
