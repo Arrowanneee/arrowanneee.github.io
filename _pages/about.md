@@ -47,7 +47,7 @@ I currently work in Hong Kong and Guangzhou ([MC2 lab](https://mc2-lab-hkust.net
 
 # 📑 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2027 · Accepted</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="/images/CogInstrument-teaser.png"><img src="/images/CogInstrument-demo.gif" alt="CogInstrument turns a planning conversation into an editable graph, updates advice, and lets users review patterns to reuse across tasks." width="640" height="500"></picture></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2027</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="/images/CogInstrument-teaser.png"><img src="/images/CogInstrument-demo.gif" alt="CogInstrument turns a planning conversation into an editable graph, updates advice, and lets users review patterns to reuse across tasks." width="640" height="500"></picture></div></div>
 <div class='paper-box-text' markdown="1">
 
 **CogInstrument: Making Causal Dependencies Manipulable for Human–LLM Alignment in Planning**
@@ -71,7 +71,7 @@ L. Luo, **A. Wang**, M. Zhou, J. Zhu, J. Cai, A. Yu, P. Hui \| [ArXiv](https://a
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2027 · Accepted</div><img src="/images/FamilyEducation.jpg" alt="A child and parent follow the same fox from a picture book into an AI conversation." width="1100" height="880"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2027</div><img src="/images/FamilyEducation.jpg" alt="A child and parent follow the same fox from a picture book into an AI conversation." width="1100" height="880"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Characterizing LLM-Based Family Education through the Lens of Activity Theory: A Scoping Review of the HCI Literature**
@@ -83,7 +83,7 @@ This scoping review synthesizes 52 studies selected from 6,540 records across 19
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2027 · Accepted</div><img src="/images/HumanAnimalHeritage.jpg" alt="A workshop storyboard reinterprets a painted encounter between a woman and a cat." width="1100" height="880"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2027</div><img src="/images/HumanAnimalHeritage.jpg" alt="A workshop storyboard reinterprets a painted encounter between a woman and a cat." width="1100" height="880"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Participatory Design for Cultural Heritage Interpretation: Envisioning Interactive Experiences for Historical Human–Animal Relationships**
