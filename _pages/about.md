@@ -64,7 +64,7 @@ CogInstrument turns a user’s goals, preferences, and constraints into an edita
 
 **ParaTutor: LLM Mediated Parent Child Tutoring through Role Separated Scaffolding Interface in Real Time**
 
-L. Luo, **A. Wang**, M. Zhou, J. Zhu, J. Cai, A. Yu, P. Hui \| [ArXiv](https://arxiv.org/abs/2606.18030)
+Lan Luo, **A. Wang**, Muzhi Zhou, J. Zhu, Jie Cai, Ao Yu, Pan Hui \| [ArXiv](https://arxiv.org/abs/2606.18030)
 
 **How can AI help parents teach without taking over?** ParaTutor introduces role-separated scaffolding through a multi-agent LLM system that coordinates who receives what support and when. It equips parents with adaptive teaching strategies while helping children visualize and reason through math problems independently. In a study with 23 parent–child pairs, children engaged more actively with word problems, and shared diagrams helped parents and children understand the problems together.
 
@@ -76,7 +76,7 @@ L. Luo, **A. Wang**, M. Zhou, J. Zhu, J. Cai, A. Yu, P. Hui \| [ArXiv](https://a
 
 **Characterizing LLM-Based Family Education through the Lens of Activity Theory: A Scoping Review of the HCI Literature**
 
-L. Luo, Y. Liang, J. Cai, **A. Wang**, D. P. Pan, M. Zhou, C. Yu, P. Hui \| [ArXiv](https://arxiv.org/abs/2609.28886)
+Lan Luo, Yuqi Liang, Jie Cai, **Anqi Wang**, Dongyijie Primo Pan, Muzhi Zhou, Chun Yu, Pan Hui \| [ArXiv](https://arxiv.org/abs/2609.28886)
 
 This scoping review synthesizes 52 studies selected from 6,540 records across 19 HCI venues. We identify six categories of educational goals and four ways LLMs mediate family learning, revealing research gaps in long-term personalization, parental workload, and family governance of AI.
 
@@ -88,7 +88,7 @@ This scoping review synthesizes 52 studies selected from 6,540 records across 19
 
 **Participatory Design for Cultural Heritage Interpretation: Envisioning Interactive Experiences for Historical Human–Animal Relationships**
 
-L. Han, W. She, X. Hu, S. Liu, J.-Q. Shi, X. Liu, **A. Wang**, D. Yip
+Lei Han, W. She, X. Hu, S. Liu, J.-Q. Shi, X. Liu, **A. Wang**, D. Yip
 
 Through a three-week participatory design workshop, we explore how people interpret historical human–animal relationships and translate diverse understandings of cultural heritage into interactive experiences.
 
