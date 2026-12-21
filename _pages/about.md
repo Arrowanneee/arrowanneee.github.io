@@ -38,12 +38,12 @@ I currently work in Hong Kong and Guangzhou ([MC2 lab](https://mc2-lab-hkust.net
 - *2025.06*: &nbsp;As the *curatorial executive* of MC2 curatorial team, I organised, prepared, and curated the world's first exhibition of Extended Reality x AI - *[Surreality (幻实之境)](https://www.facebook.com/HKUSTGZINFH/posts/-surreality-a-glimpse-into-the-fusion-of-the-real-virtualhkust-guangzhou-proudly/748482837700433/)*. The exhibition is open to the public and is on display at 🇨🇳HKUST (GZ) in China from 26 June - 26 August. 
 - *2025.06*: &nbsp;🎉🎉 *Pinning “Reflection” on the Agenda* was accepted to 🇳🇴CSCW 2025 (Poster Track)!
 <!-- - *2025.03*: I organized a field trip as part of the UCUG1001 course, facilitating a visit and learning experience for first-year undergraduate students to Qihui School (a special education school) in Nansha, China. -->
-<!-- - *2025.02*: I served as a TA for UCUG1001 (L02) course - Behavioral Foundations of University Education: Habits, Mindsets, and Wellness at HKUST(GZ).-->
-<!-- - *2024.09*: I served as a TA for INFH 5000 course - Information Science and Technology: Essentials and Trends at HKUST(GZ).-->
+<!-- - *2025.02*: I served as a TA for the UCUG1001 (L02) course - Behavioral Foundations of University Education: Habits, Mindsets, and Wellness at HKUST(GZ).-->
+<!-- - *2024.09*: I served as a TA for the INFH 5000 course - Information Science and Technology: Essentials and Trends at HKUST(GZ).-->
 - *2024.07*: &nbsp;🎉🎉 *Towards AI-Architecture Liberty* was accepted to ACM Computing Surveys!
 <!-- - *2024.04*: I passed the PQE and became a Ph.D. candidate in the Individualized Interdisciplinary Program under the Division of Emerging Interdisciplinary Areas at HKUST.-->
 <!-- - *2022.11*: I presented our work *Decentralized, not Dehumanized in the Metaverse* online as first author in 24th ACM International Conference on Multimodal Interaction (7-11 Nov 2022) Bengaluru, India.-->
-<!-- - *2022.11*: &nbsp;🏅🏅 *Decentralized, not Dehumanized in the Metaverse* was selected as Blue Sky Track Winners (3rd Place) at ICMI 2022 - [CCC Blog](https://cccblog.org/2022/11/17/blue-sky-track-winners-at-icmi-2022/). The conference was held in Bengaluru (Bangalore), India on on November 7-11th.-->
+<!-- - *2022.11*: &nbsp;🏅🏅 *Decentralized, not Dehumanized in the Metaverse* was selected as Blue Sky Track Winners (3rd Place) at ICMI 2022 - [CCC Blog](https://cccblog.org/2022/11/17/blue-sky-track-winners-at-icmi-2022/). The conference was held in Bengaluru (Bangalore), India, on November 7-11th.-->
 
 # 📑 Publications 
 
@@ -52,7 +52,9 @@ I currently work in Hong Kong and Guangzhou ([MC2 lab](https://mc2-lab-hkust.net
 
 **CogInstrument: Making Causal Dependencies Manipulable for Human–LLM Alignment in Planning**
 
-**[Anqi Wang](https://arrowanneee.github.io/)**, [Dongyijie Primo Pan](https://primopan.github.io/about/), [Xin Tong](https://cma.hkust-gz.edu.cn/faculty-regular/tong-xin/), [Pan Hui](https://panhui.people.ust.hk/) \| [ArXiv](https://arxiv.org/abs/2604.10587)
+**[Anqi Wang](https://arrowanneee.github.io/)**, [Dongyijie Primo Pan](https://primopan.github.io/about/), [Xin Tong](https://cma.hkust-gz.edu.cn/faculty-regular/tong-xin/), [Pan Hui](https://panhui.people.ust.hk/) 
+
+[ArXiv](https://arxiv.org/abs/2604.10587) \| **ACM Conference on Human Factors in Computing Systems (CHI 2027)**, Pittsburgh, USA, May 2027
 
 CogInstrument turns a user’s goals, preferences, and constraints into an editable dependency graph. Users can review which decisions a change affects and choose which reasoning patterns to carry into another task.
 
@@ -62,9 +64,11 @@ CogInstrument turns a user’s goals, preferences, and constraints into an edita
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CSCW · Minor Revision</div><img src="/images/ParaTutor.jpg" alt="A main agent uses shared state to coordinate tutoring prompts for parents and visual models for children." width="1672" height="941"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**ParaTutor: LLM Mediated Parent Child Tutoring through Role Separated Scaffolding Interface in Real Time**
+**ParaTutor: LLM-Mediated Parent-Child Tutoring through Role-Separated Scaffolding Interface in Real Time**
 
-Lan Luo, **A. Wang**, Muzhi Zhou, J. Zhu, Jie Cai, Ao Yu, Pan Hui \| [ArXiv](https://arxiv.org/abs/2606.18030)
+Lan Luo, **Anqi Wang**, Muzhi Zhou, J. Zhu, Jie Cai, Ao Yu, Pan Hui 
+
+[ArXiv](https://arxiv.org/abs/2606.18030)
 
 **How can AI help parents teach without taking over?** ParaTutor introduces role-separated scaffolding through a multi-agent LLM system that coordinates who receives what support and when. It equips parents with adaptive teaching strategies while helping children visualize and reason through math problems independently. In a study with 23 parent–child pairs, children engaged more actively with word problems, and shared diagrams helped parents and children understand the problems together.
 
@@ -76,7 +80,9 @@ Lan Luo, **A. Wang**, Muzhi Zhou, J. Zhu, Jie Cai, Ao Yu, Pan Hui \| [ArXiv](htt
 
 **Characterizing LLM-Based Family Education through the Lens of Activity Theory: A Scoping Review of the HCI Literature**
 
-Lan Luo, Yuqi Liang, Jie Cai, **Anqi Wang**, Dongyijie Primo Pan, Muzhi Zhou, Chun Yu, Pan Hui \| [ArXiv](https://arxiv.org/abs/2609.28886)
+Lan Luo, Yuqi Liang, Jie Cai, **Anqi Wang**, Dongyijie Primo Pan, Muzhi Zhou, Chun Yu, Pan Hui 
+
+[ArXiv](https://arxiv.org/abs/2609.28886) \| **ACM Conference on Human Factors in Computing Systems (CHI 2027)**, Pittsburgh, USA, May 2027
 
 This scoping review synthesizes 52 studies selected from 6,540 records across 19 HCI venues. We identify six categories of educational goals and four ways LLMs mediate family learning, revealing research gaps in long-term personalization, parental workload, and family governance of AI.
 
@@ -88,7 +94,9 @@ This scoping review synthesizes 52 studies selected from 6,540 records across 19
 
 **Participatory Design for Cultural Heritage Interpretation: Envisioning Interactive Experiences for Historical Human–Animal Relationships**
 
-Lei Han, W. She, X. Hu, S. Liu, J.-Q. Shi, X. Liu, **A. Wang**, D. Yip
+Lei Han, W. She, X. Hu, S. Liu, J.-Q. Shi, X. Liu, **Anqi Wang**, David Yip
+
+**ACM Conference on Human Factors in Computing Systems (CHI 2027)**, Pittsburgh, USA, May 2027
 
 Through a three-week participatory design workshop, we explore how people interpret historical human–animal relationships and translate diverse understandings of cultural heritage into interactive experiences.
 
@@ -98,11 +106,11 @@ Through a three-week participatory design workshop, we explore how people interp
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><picture><source media="(prefers-reduced-motion: reduce)" srcset="/images/NexusAI-teaser.png"><img referrerpolicy="no-referrer" src="https://anqi-wang-portfolio.pages.dev/media/nexusai-chi27-context-tour-v2.webp" alt="NexusAI lets users enter a prompt, select and filter AI-generated ideas, decompose them into What, How, and Value fragments, and transform or recombine fragments and whole ideas." width="1024" height="768"></picture></div></div>
 <div class='paper-box-text' markdown="1">
 
-**NexusAI: Surporting Design Space Exploration of Ideas through Cognitive Abstraction**
+**NexusAI: Supporting Design Space Exploration of Ideas through Cognitive Abstraction**
 
 **[Anqi Wang](https://arrowanneee.github.io/)**, Bingqian Wang, Huiyang Chen, Keqing Jiao, Lei Han, [Xin Tong](https://cma.hkust-gz.edu.cn/faculty-regular/tong-xin/), [Pan Hui](https://panhui.people.ust.hk/) \| [ArXiv](https://arxiv.org/abs/2604.10575)
 
-Proposing Cognitive Abstraction (CA), an intermediate layer transforming monolithic LLM outputs into manipulable, multi-dimensional design spaces to solve compositional opacity; implementing it and evaluating via user studies.
+Proposing Cognitive Abstraction (CA), an intermediate layer transforming monolithic LLM outputs into manipulable, multi-dimensional design spaces to solve compositional opacity; implementing it and evaluating it via user studies.
 </div>
 </div>
 
