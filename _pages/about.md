@@ -179,7 +179,7 @@ Echoing Streams combines reconstructed terrain, live calligraphy, and responsive
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge">ICMI 2022</div><img src='/images/ICMI22.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge">ICMI 2022</div><img src='/images/ICMI22-NFT-continuum.png' alt="A collector combines a kitten NFT with a text request for a starry cape in a bottom-up co-creation loop." width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Decentralized, not Dehumanized in the Metaverse: Bringing Utility to NFTs through Multimodal Interaction**
@@ -205,7 +205,7 @@ This study examines how creative coders reflect while working with LLMs and iden
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge">ISEA 2024</div><img src='/images/ISEA24.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image paper-box-image--full-width'><div><div class="badge">ISEA 2024</div><img src='/images/PoEmotion-strokes.png' alt="Poem segments are mapped to emotional valence and arousal and four calligraphic stroke styles." width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
 **PoEmotion: Generative Calligraphy Visualizing Emotion in Poems**
@@ -218,7 +218,7 @@ PoEmotion maps emotions detected in poems to generated Chinese calligraphy strok
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='/images/Reflexa-teaserfig.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='/images/Reflexa-wave.png' alt="Core prompts reflection, Flow tracks wave versions, and Spark previews 3D and fractal variations." width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Reflexa: Uncovering How LLM-Supported Reflection Scaffolding Reshapes Creativity in Creative Coding**
