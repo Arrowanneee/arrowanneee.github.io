@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<!-- Adapted from the Nerfies project-page template (CC BY-SA 4.0).
+     Original: https://github.com/nerfies/nerfies.github.io — no analytics or original media retained. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://arrowanneee.github.io/designerlyloop/">
+  <meta property="og:url" content="https://arrowanneee.github.io/designerlyloop/">
+  <meta name="description" content="DesignerlyLoop: Forming Design Intent through Curated Reasoning for Human–LLM Alignment.">
+  <meta property="og:title" content="DesignerlyLoop">
+  <meta property="og:description" content="A design workspace for iterative human–AI design reasoning. ACM DIS 2026.">
+  <title>DesignerlyLoop: Forming Design Intent through Curated Reasoning</title>
+  <link rel="stylesheet" href="assets/css/bulma.min.css">
+  <link rel="stylesheet" href="assets/css/nerfies-index.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言">
+  <button id="lang-zh" type="button" lang="zh-CN" aria-pressed="false">中文</button>
+  <span aria-hidden="true">/</span>
+  <button id="lang-en" type="button" lang="en" aria-pressed="true">EN</button>
+</nav>
+<a class="skip-link" href="#abstract"><span data-zh="跳转至摘要">Skip to abstract</span></a>
+<section class="hero publication-header">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title"><span data-zh="DesignerlyLoop：以策导式推理促进设计意图形成与人机协作对齐">DesignerlyLoop: Forming Design Intent through Curated Reasoning for Human–LLM Alignment</span></h1>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><a href="https://arrowanneee.github.io/" target="_blank" rel="noopener">Anqi Wang</a><sup>1,2</sup>,</span>
+            <span class="author-block">Zhengyi Li<sup>3</sup>,</span>
+            <span class="author-block"><a href="https://arklab-hkustgz.com/profile/xintong" target="_blank" rel="noopener">Xin Tong</a><sup>2</sup>,</span>
+            <span class="author-block"><a href="https://panhui.people.ust.hk/" target="_blank" rel="noopener">Pan Hui</a><sup>1,2</sup></span>
+          </div>
+          <div class="is-size-6 publication-authors affiliations">
+            <span class="author-block"><sup>1</sup><span data-zh="香港科技大学，">HKUST,</span></span>
+            <span class="author-block"><sup>2</sup><span data-zh="香港科技大学（广州），">HKUST (Guangzhou),</span></span>
+            <span class="author-block"><sup>3</sup><span data-zh="中南大学邓迪国际学院">Dundee International Institute, Central South University</span></span>
+          </div>
+          <p class="publication-venue is-size-5">ACM DIS 2026</p>
+
+          <div class="column has-text-centered publication-link-column">
+            <div class="publication-links">
+              <span class="link-block"><a href="https://doi.org/10.1145/3800645.3812885" class="external-link button is-normal is-rounded is-dark" target="_blank" rel="noopener"><span class="icon" aria-hidden="true">▤</span><span><span data-zh="论文">Paper</span></span></a></span>
+              <span class="link-block"><a href="https://arxiv.org/abs/2511.15331" class="external-link button is-normal is-rounded is-dark" target="_blank" rel="noopener"><span class="icon" aria-hidden="true">↗</span><span>arXiv</span></a></span>
+              <span class="link-block"><a href="#demo" class="button is-normal is-rounded is-dark"><span class="icon" aria-hidden="true">▶</span><span><span data-zh="演示">Demo</span></span></a></span>
+              <span class="link-block"><a href="#agent" class="button is-normal is-rounded is-dark"><span class="icon" aria-hidden="true">✳</span><span>Agent</span></a></span>
+            </div>
+          </div>
+          <p class="preview-note"><span data-zh="研究项目主页 · 应用代码暂未公开">Research project page · Application source not publicly available</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero teaser" id="demo">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <div class="recorded-demo">
+        <img id="demo-media" src="assets/research-interface.jpg" alt="Recorded demonstration of the DesignerlyLoop research prototype: a design brief is transformed into connected design and reasoning nodes" data-zh-alt="DesignerlyLoop 科研原型演示：从设计任务生成相互连接的设计与推理节点" data-gif="https://arrowanneee.github.io/images/DesignerlyLoop-demo.gif">
+        <button id="media-toggle" class="button is-small is-light" type="button" aria-pressed="false">Play demo ▶</button>
+      </div>
+      <h2 class="subtitle has-text-centered teaser-caption"><b>DesignerlyLoop</b><span data-zh=" 通过相互连接的设计工作空间和聚焦式推理路径，帮助设计师逐步形成开放性设计任务中的设计意图。"> helps designers develop an open-ended intent through a connected design workspace and focused reasoning paths.</span></h2>
+      <p class="figure-caption"><span data-zh="原始 DIS 2026 研究原型的录制演示。">Recorded demonstration of the original DIS 2026 research prototype.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="abstract">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3"><span data-zh="摘要">Abstract</span></h2>
+        <div class="content has-text-justified">
+          <p><span data-zh="设计思考具有迭代性和探索性：随着设计师不断考察不同方案，其目标、偏好和约束条件也会逐渐形成并发生变化。然而，对话式大语言模型通常将每一次用户输入视为已经确定的意图，并据此生成回答。">Design thinking is iterative and exploratory: goals, preferences, and constraints often evolve as designers consider alternatives. Conversational LLMs, however, typically respond to each prompt as if the user's intent were already settled.</span></p>
+          <p><span data-zh="为此，我们提出 DesignerlyLoop，将设计意图画布与嵌套的推理画布连接起来。设计师可以探索不同的推理路径、完善局部决策，并将有价值的推理成果纳入整体设计过程。20 位设计师参与的被试内对照实验表明，相较于基线系统，DesignerlyLoop 在可用性、创造力支持、人机协作体验和专家评估的设计成果等方面均有所提升。">We introduce DesignerlyLoop, a system that connects a design intent canvas with nested reasoning canvases. Designers can develop alternative reasoning paths, refine local decisions, and incorporate selected insights into the broader project. A within-subject study with 20 designers found improvements in usability, creativity support, AI collaboration and expert-rated design outcomes compared with a baseline.</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-method" id="method">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered"><span data-zh="DesignerlyLoop 如何工作">How DesignerlyLoop works</span></h2>
+    <div class="content has-text-justified centered-copy">
+      <p><span data-zh="设计师不必直接向 AI 索取完整方案，而是可以围绕关键决策组织项目，深入探索某一具体问题，再将有价值的结果融入整体设计过程。">Rather than asking for a complete solution, designers can structure the project into meaningful decisions, explore an individual decision in greater depth, and return the useful results to the project.</span></p>
+    </div>
+    <figure class="paper-figure">
+      <img src="assets/two-canvases.jpg" alt="Two linked layers: design intent canvas and LLM reasoning canvases" data-zh-alt="相互连接的设计意图画布与大语言模型推理画布" loading="lazy">
+      <figcaption class="figure-caption"><b><span data-zh="相互连接的双层画布。">Two connected canvases.</span></b><span data-zh=" 主画布组织整体项目意图，嵌套画布支持针对具体节点的深度推理；选定的结果将成为后续设计的上下文。"> The main canvas captures project intent; nested canvases support focused reasoning. Selected outputs become part of the larger design context.</span></figcaption>
+    </figure>
+    <div class="columns is-centered mechanism-columns">
+      <div class="column">
+        <h3 class="title is-5"><span data-zh="1. 组织设计意图">1. Structure intent</span></h3>
+        <p><span data-zh="将项目任务、约束和设计阶段组织成相互关联的决策，并随项目进展持续修订。">Organize the brief, constraints, and design stages as connected decisions that can change throughout the project.</span></p>
+      </div>
+      <div class="column">
+        <h3 class="title is-5"><span data-zh="2. 探索推理路径">2. Explore reasoning</span></h3>
+        <p><span data-zh="打开单个设计节点，利用针对性的推理工作流探索候选方案、评估标准与设计假设。">Open an individual node and use a targeted reasoning workflow to examine alternatives, criteria, and assumptions.</span></p>
+      </div>
+      <div class="column">
+        <h3 class="title is-5"><span data-zh="3. 完善设计方案">3. Refine the design</span></h3>
+        <p><span data-zh="修订或复用选定的推理成果，并将其融入主画布，推进后续设计。">Revise or reuse selected reasoning outputs and carry them forward into the main design process.</span></p>
+      </div>
+    </div>
+    <figure class="paper-figure interface-figure">
+      <img src="assets/research-interface.jpg" alt="Annotated original DesignerlyLoop interface" data-zh-alt="DesignerlyLoop 原始研究原型界面的标注示意" loading="lazy">
+      <figcaption class="figure-caption"><b><span data-zh="研究原型界面。">Research system interface.</span></b><span data-zh=" 项目工作空间、相互连接的设计节点、嵌套推理画布，以及已保存的推理工作流。"> A project workspace, connected design nodes, nested reasoning and saved reasoning workflows.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section agent-release" id="agent">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">DesignerlyLoop Agent <span class="tag is-light">v0.3</span></h2>
+    <div class="content has-text-justified centered-copy">
+      <p><span data-zh="新版工程原型引入了带有执行边界的 Agent 控制器。给定设计目标后，智能体会从六种既有设计能力中选择合适的工具，根据工具返回的结果更新任务状态，并决定继续执行、请求澄清，或结束任务。原有的手动操作画布与推理方法仍然保留。">The new engineering version introduces a bounded Agent Controller. Given a design objective, the agent selects among six existing design capabilities, uses the tool results to update its task state, and decides whether to continue, request clarification, or stop. The original manual canvas and reasoning methods remain available.</span></p>
+    </div>
+    <div class="agent-flow" aria-label="Goal, Agent Controller, design tools, results, iterate" data-zh-aria-label="目标、Agent 控制器、设计工具、执行成果、迭代">
+      <div><b><span data-zh="设计目标">Design goal</span></b><small><span data-zh="项目上下文">Project context</span></small></div><span aria-hidden="true">→</span>
+      <div><b><span data-zh="Agent 控制器">Agent controller</span></b><small><span data-zh="选择下一步操作">Choose next action</span></small></div><span aria-hidden="true">→</span>
+      <div><b><span data-zh="6 种设计工具">6 design tools</span></b><small><span data-zh="执行并获取结果">Execute and observe</span></small></div><span aria-hidden="true">→</span>
+      <div><b><span data-zh="设计成果">Design artifacts</span></b><small><span data-zh="返回画布">Return to canvas</span></small></div>
+    </div>
+    <p class="figure-caption"><span data-zh="控制器依据实际返回的结果迭代执行，达到操作次数、运行时长或模型调用次数上限时停止。">The controller repeats this cycle based on observed outputs and stops at bounded action, time, or model-request limits.</span></p>
+    <details class="sample-details">
+      <summary><span data-zh="示例：设计安静且包容的共享工作空间">Example: design a quiet, inclusive shared workspace</span></summary>
+      <p class="sample-note"><span data-zh="示例流程演示，本页面不会调用模型。">Illustrative walkthrough — this page does not call a model.</span></p>
+      <ol id="agent-steps" class="sample-timeline">
+        <li><span class="trace-icon">01</span><div><b><span data-zh="规划工作流">Plan workflow</span></b><span><span data-zh="明确目标用户、约束和设计目标。">Frame the audience, constraints, and design objective.</span></span></div><small class="trace-state">Ready</small></li>
+        <li><span class="trace-icon">02</span><div><b><span data-zh="展开设计阶段">Develop design stages</span></b><span><span data-zh="识别容易受到打扰的场景，以及需要安静工作的用户。">Identify where interruptions occur and who needs quiet work.</span></span></div><small class="trace-state">Ready</small></li>
+        <li><span class="trace-icon">03</span><div><b><span data-zh="探索备选方案">Explore alternatives</span></b><span><span data-zh="比较安静区域与轻量级状态提示等方案。">Compare quiet zones and lightweight availability signals.</span></span></div><small class="trace-state">Ready</small></li>
+      </ol>
+      <button id="trace-play" class="button is-small is-dark" type="button"><span data-zh="播放示例工作流">Play sample workflow</span></button>
+      <p id="trace-result" hidden><span data-zh="示例完成。工程原型支持将设计成果返回画布；此处仅演示流程，不是真实模型调用。">Sample complete. The engineering prototype supports returning design artifacts to the canvas; this is an illustrative walkthrough, not a live model call.</span></p>
+    </details>
+  </div>
+</section>
+
+<section class="section" id="results">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered"><span data-zh="研究评估">Evaluation</span></h2>
+    <p class="eval-intro"><span data-zh="通过被试内对照实验评估 DIS 2026 原始科研原型，并与集成式基线系统比较。">A controlled within-subject study evaluated the original DIS 2026 research prototype against an integrated baseline.</span></p><div class="eval-highlights" aria-label="Selected results" data-zh-aria-label="核心成果"><div class="eval-highlight"><strong>+15.6%</strong><b><span data-zh="专家评分 · 有用性">Expert usefulness</span></b><small>2.62 → 3.03 · p = .004</small></div><div class="eval-highlight"><strong>+7.1%</strong><b><span data-zh="专家评分 · 设计质量">Expert design quality</span></b><small>3.78 → 4.05 · p = .006</small></div><div class="eval-highlight"><strong>+12.5%</strong><b><span data-zh="系统可用性">System usability</span></b><small>69.0 → 77.6 · p = .030</small></div><div class="eval-highlight"><strong>+21.0%</strong><b><span data-zh="创造力支持">Creativity support</span></b><small>78.7 → 95.2 · p &lt; .001</small></div></div>
+<p class="eval-kpi-note"><span data-zh="相对于基线均值的增幅，非百分点变化。">Relative changes from the baseline means, not percentage-point differences.</span></p>
+    
+<div class="eval-content eval-summary">
+<h3 class="title is-5 eval-section-title"><span data-zh="A. 研究设计">A. Study design</span></h3>
+<dl class="eval-key-rows"><div><dt><span data-zh="形成式研究">Formative study</span></dt><dd><span data-zh="8 位设计师参与系统设计">8 designers informed system design</span></dd></div><div><dt><span data-zh="对照实验">Controlled study</span></dt><dd><span data-zh="20 位有大语言模型经验的设计师 · 同主题 2 次各 30 分钟 · 间隔 20 分钟">20 designers with LLM experience · same topic, 2 × 30-minute sessions · 20-minute break</span></dd></div><div><dt><span data-zh="公平对照">Fair comparison</span></dt><dd><span data-zh="同模型、提示模板与节点式画布；仅策导式推理交互不同，平衡体验顺序">Same model, prompt templates and node-based canvas; only curated reasoning differed; counterbalanced order</span></dd></div></dl>
+<p class="eval-summary-note"><span data-zh="通过问卷、访谈及专家评分评估体验与成果。">Questionnaires, interviews and expert ratings assessed experience and outcomes.</span></p>
+<section class="eval-group-panel" aria-labelledby="eval-1-heading"><h3 id="eval-1-heading" class="title is-5 eval-section-title"><span data-zh="1. 设计成果 · 专家与参与者评分">1. Design outcomes · expert and self-assessment</span></h3>
+<div class="table-container results-table eval-key-table"><table class="table is-fullwidth is-hoverable" aria-label="Selected expert results" data-zh-aria-label="专家评分核心结果"><thead><tr><th scope="col"><span data-zh="评估指标">Measure</span></th><th scope="col"><span data-zh="基线系统">Baseline</span></th><th scope="col">DesignerlyLoop</th><th scope="col"><span data-zh="p 值">p-value</span></th></tr></thead><tbody><tr class="eval-key-significant"><th scope="row"><span data-zh="专家评分 · 有用性">Expert usefulness</span></th><td>2.62</td><td><b>3.03</b></td><td>.004</td></tr><tr class="eval-key-significant"><th scope="row"><span data-zh="专家评分 · 设计质量">Expert design quality</span></th><td>3.78</td><td><b>4.05</b></td><td>.006</td></tr><tr class="eval-key-nonsignificant"><th scope="row"><span data-zh="专家评分 · 新颖性">Expert novelty</span></th><td>4.79</td><td>5.10</td><td>.058</td></tr></tbody></table></div>
+<details class="eval-disclosure" id="eval-1-details"><summary><span class="eval-disclosure-note"><span data-zh="专家评估中有用性与设计质量显著提升，新颖性差异不显著；参与者自评三项指标均显著提升。">Expert usefulness and quality improved significantly; expert novelty did not. All three participant self-assessment measures improved significantly.</span></span><span class="eval-disclosure-control"><span class="eval-when-closed" data-zh="查看全部">View all</span><span class="eval-when-open" data-zh="收起">View less</span><span class="eval-chevron" aria-hidden="true"></span></span></summary><div class="eval-disclosure-body"><div class="table-container results-table eval-table"><table class="table is-fullwidth is-hoverable" aria-label="Design outcome ratings" data-zh-aria-label="设计成果评分"><thead><tr><th scope="col"><span data-zh="评估指标">Measure</span></th><th scope="col"><span data-zh="基线系统">Baseline</span><small><span data-zh="均值 / SD">Mean / SD</span></small></th><th scope="col">DesignerlyLoop<small><span data-zh="均值 / SD">Mean / SD</span></small></th><th scope="col"><span data-zh="p 值">p-value</span><small><span data-zh="检验统计量">Test statistic</span></small></th></tr></thead><tbody><tr class="eval-group"><th colspan="4" scope="rowgroup"><span data-zh="专家评分">Expert rating</span></th></tr><tr class="eval-nonsignificant"><th scope="row"><span data-zh="新颖性（N）">Novelty (N)</span></th><td>4.79<small>1.35</small></td><td><b>5.10</b><small>1.18</small></td><td>.058<small><span data-zh="不显著">n.s.</span></small></td></tr><tr class="eval-significant"><th scope="row"><span data-zh="有用性（U）">Usefulness (U)</span></th><td>2.62<small>1.56</small></td><td><b>3.03</b><small>1.61</small></td><td>.004</td></tr><tr class="eval-significant"><th scope="row"><span data-zh="设计质量">Design quality</span></th><td>3.78<small>1.40</small></td><td><b>4.05</b><small>1.17</small></td><td>.006</td></tr><tr class="eval-group"><th colspan="4" scope="rowgroup"><span data-zh="参与者自评">Participant self-assessment</span></th></tr><tr class="eval-significant"><th scope="row"><span data-zh="新颖性（N）">Novelty (N)</span></th><td>4.25<small>1.59</small></td><td><b>5.20</b><small>1.54</small></td><td>.001<small>t = 3.866</small></td></tr><tr class="eval-significant"><th scope="row"><span data-zh="有用性（U）">Usefulness (U)</span></th><td>1.96<small>1.29</small></td><td><b>2.79</b><small>1.66</small></td><td>&lt; .001<small>t = 4.171</small></td></tr><tr class="eval-significant"><th scope="row"><span data-zh="设计质量">Design quality</span></th><td>3.11<small>1.32</small></td><td><b>3.99</b><small>1.41</small></td><td>&lt; .001<small>t = 5.286</small></td></tr></tbody></table></div><p class="eval-note"><span data-zh="有用性综合考虑需求重要性、预期普及度与使用频率；设计质量为论文报告的新颖性与有用性的综合指标。附录表 8 报告了专家评估的 p 值，但未单列检验统计量；研究采用 Kendall’s W 检验评分者一致性。">Usefulness combines addressed-need importance, expected reach and usage frequency; quality is the reported composite of novelty and usefulness. Expert p-values are reported without separate test statistics in Appendix Table 8; Kendall’s W was used to assess inter-rater consistency.</span></p><h4 class="eval-detail-heading"><span data-zh="有用性细分指标（参与者自评）">Usefulness components (self-assessment)</span></h4><p class="eval-lead"><span data-zh="参与者自评的有用性细分指标（附录表 7）：">Self-assessed usefulness components (Appendix Table 7):</span></p><div class="table-container results-table eval-table"><table class="table is-fullwidth is-hoverable" aria-label="Self-reported usefulness components" data-zh-aria-label="自评有用性细分指标"><thead><tr><th scope="col"><span data-zh="评估指标">Measure</span></th><th scope="col"><span data-zh="基线系统">Baseline</span><small><span data-zh="均值 / SD">Mean / SD</span></small></th><th scope="col">DesignerlyLoop<small><span data-zh="均值 / SD">Mean / SD</span></small></th><th scope="col"><span data-zh="p 值">p-value</span><small><span data-zh="检验统计量">Test statistic</span></small></th></tr></thead><tbody><tr class="eval-nonsignificant"><th scope="row"><span data-zh="预期使用普及度">Expected reach</span></th><td>5.95<small>1.54</small></td><td><b>6.60</b><small>1.96</small></td><td>.074<small><span data-zh="不显著">n.s.</span></small><small>V = 71</small></td></tr><tr class="eval-nonsignificant"><th scope="row"><span data-zh="预期使用频率">Usage frequency</span></th><td>6.40<small>2.30</small></td><td><b>6.95</b><small>2.06</small></td><td>.077<small><span data-zh="不显著">n.s.</span></small><small>t = 1.868</small></td></tr><tr class="eval-significant"><th scope="row"><span data-zh="需求重要性">Importance</span></th><td>3.50<small>1.92</small></td><td><b>3.95</b><small>0.89</small></td><td>.018<small>V = 28</small></td></tr></tbody></table></div></div></details></section>
+<section class="eval-group-panel" aria-labelledby="eval-2-heading"><h3 id="eval-2-heading" class="title is-5 eval-section-title"><span data-zh="2. 可用性与人机协作体验">2. Usability and human–AI interaction</span></h3>
+<div class="table-container results-table eval-key-table"><table class="table is-fullwidth is-hoverable" aria-label="Selected human–AI interaction results" data-zh-aria-label="人机协作核心结果"><thead><tr><th scope="col"><span data-zh="评估指标">Measure</span></th><th scope="col"><span data-zh="基线系统">Baseline</span></th><th scope="col">DesignerlyLoop</th><th scope="col"><span data-zh="p 值">p-value</span></th></tr></thead><tbody><tr class="eval-key-significant"><th scope="row"><span data-zh="控制感">Controllability</span></th><td>13.5</td><td><b>16.2</b></td><td>.002</td></tr><tr class="eval-key-significant"><th scope="row"><span data-zh="协作体验">Collaboration</span></th><td>13.8</td><td><b>16.4</b></td><td>.012</td></tr><tr class="eval-key-significant"><th scope="row"><span data-zh="信任度">Trust</span></th><td>12.6</td><td><b>15.9</b></td><td>&lt; .001</td></tr></tbody></table></div>
+<details class="eval-disclosure" id="eval-2-details"><summary><span class="eval-disclosure-note"><span data-zh="系统可用性显著提升；人机交互五项维度中四项显著改善，认知负荷差异不显著（p = .094）。">Usability (SUS) improved significantly, as did four of five interaction dimensions; cognitive load did not change significantly (p = .094).</span></span><span class="eval-disclosure-control"><span class="eval-when-closed" data-zh="查看全部">View all</span><span class="eval-when-open" data-zh="收起">View less</span><span class="eval-chevron" aria-hidden="true"></span></span></summary><div class="eval-disclosure-body"><div class="table-container results-table eval-table"><table class="table is-fullwidth is-hoverable" aria-label="Usability and human–AI interaction" data-zh-aria-label="系统可用性与人机交互体验"><thead><tr><th scope="col"><span data-zh="评估指标">Measure</span></th><th scope="col"><span data-zh="基线系统">Baseline</span><small><span data-zh="均值 / SD">Mean / SD</span></small></th><th scope="col">DesignerlyLoop<small><span data-zh="均值 / SD">Mean / SD</span></small></th><th scope="col"><span data-zh="p 值">p-value</span><small><span data-zh="检验统计量">Test statistic</span></small></th></tr></thead><tbody><tr class="eval-significant"><th scope="row"><span data-zh="系统可用性（SUS）">System usability (SUS)</span></th><td>69.0<small>19.1</small></td><td><b>77.6</b><small>13.0</small></td><td>.030<small>t = 2.34</small></td></tr><tr class="eval-significant"><th scope="row"><span data-zh="控制感">Controllability</span></th><td>13.5<small>3.12</small></td><td><b>16.2</b><small>2.88</small></td><td>.002<small>t = 3.65</small></td></tr><tr class="eval-significant"><th scope="row"><span data-zh="协作体验">Collaboration</span></th><td>13.8<small>4.06</small></td><td><b>16.4</b><small>2.56</small></td><td>.012<small>t = 2.80</small></td></tr><tr class="eval-significant"><th scope="row"><span data-zh="透明度">Transparency</span></th><td>13.8<small>3.89</small></td><td><b>16.3</b><small>2.47</small></td><td>.006<small>V = 135</small></td></tr><tr class="eval-nonsignificant"><th scope="row"><span data-zh="认知负荷 ↓">Cognitive load ↓</span></th><td>11.8<small>4.82</small></td><td><b>9.40</b><small>5.11</small></td><td>.094<small><span data-zh="不显著">n.s.</span></small><small>t = −1.76</small></td></tr><tr class="eval-significant"><th scope="row"><span data-zh="信任度">Trust</span></th><td>12.6<small>3.03</small></td><td><b>15.9</b><small>2.02</small></td><td>&lt; .001<small>V = 136</small></td></tr></tbody></table></div><h4 class="eval-detail-heading"><span data-zh="感知自主性与设计成果">Perceived agency and design outcomes</span></h4><p class="eval-lead"><span data-zh="探索性相关分析（附录表 9）考察自信程度与 AI 依赖度同自评成果的关联。两套系统中，自信程度与三项成果指标均未呈显著相关；基线系统中的 AI 依赖度与三项成果指标显著相关，而 DesignerlyLoop 中仅与有用性和设计质量显著相关。相关关系不意味着因果关系。">Exploratory correlation analysis (Appendix Table 9) related perceived self-confidence and reliance on AI to self-rated outcomes. Neither system showed a significant association between self-confidence and novelty, usefulness or quality. AI reliance correlated with all three outcomes under the baseline, but with usefulness and quality only under DesignerlyLoop. These associations do not demonstrate causation.</span></p><div class="table-container results-table eval-table"><table class="table is-fullwidth is-hoverable" aria-label="Perceived agency and self-assessed outcomes correlations" data-zh-aria-label="感知自主性与自评成果相关分析"><thead><tr><th scope="col"><span data-zh="Spearman ρ">Spearman ρ</span></th><th scope="col"><span data-zh="基线系统">Baseline</span></th><th scope="col">DesignerlyLoop</th></tr></thead><tbody><tr class="eval-group"><th colspan="3" scope="rowgroup"><span data-zh="自信程度">Self-confidence</span></th></tr><tr><th scope="row"><span data-zh="新颖性">Novelty</span></th><td>−.041</td><td>−.116</td></tr><tr><th scope="row"><span data-zh="有用性">Usefulness</span></th><td>.188</td><td>.223</td></tr><tr><th scope="row"><span data-zh="设计质量">Quality</span></th><td>.079</td><td>.085</td></tr><tr class="eval-group"><th colspan="3" scope="rowgroup"><span data-zh="AI 依赖度">Reliance on AI</span></th></tr><tr><th scope="row"><span data-zh="新颖性">Novelty</span></th><td>.372*</td><td>.231</td></tr><tr><th scope="row"><span data-zh="有用性">Usefulness</span></th><td>.408**</td><td>.430**</td></tr><tr><th scope="row"><span data-zh="设计质量">Quality</span></th><td>.441**</td><td>.406**</td></tr></tbody></table></div><p class="eval-note"><span data-zh="* p &lt; .05；** p &lt; .01。论文未报告这些相关系数的精确 p 值。">* p &lt; .05; ** p &lt; .01. Exact p-values are not reported for these correlations.</span></p></div></details></section>
+<section class="eval-group-panel" aria-labelledby="eval-3-heading"><h3 id="eval-3-heading" class="title is-5 eval-section-title"><span data-zh="3. 创造力支持">3. Creativity support</span></h3>
+<div class="table-container results-table eval-key-table"><table class="table is-fullwidth is-hoverable" aria-label="Selected creativity support results" data-zh-aria-label="创造力支持核心结果"><thead><tr><th scope="col"><span data-zh="评估指标">Measure</span></th><th scope="col"><span data-zh="基线系统">Baseline</span></th><th scope="col">DesignerlyLoop</th><th scope="col"><span data-zh="p 值">p-value</span></th></tr></thead><tbody><tr class="eval-key-significant"><th scope="row"><span data-zh="CSI 总分">Reported CSI total</span></th><td>78.7</td><td><b>95.2</b></td><td>&lt; .001</td></tr><tr class="eval-key-significant"><th scope="row"><span data-zh="探索性">Exploration</span></th><td>14.0</td><td><b>17.4</b></td><td>&lt; .001</td></tr><tr class="eval-key-significant"><th scope="row"><span data-zh="表达能力">Expressiveness</span></th><td>13.5</td><td><b>16.2</b></td><td>&lt; .001</td></tr></tbody></table></div>
+<details class="eval-disclosure" id="eval-3-details"><summary><span class="eval-disclosure-note"><span data-zh="CSI 总分与六项维度中的五项显著提升；投入是否值得的差异不显著（p = .067）。">The total and five of six CSI dimensions improved significantly; worth the effort did not (p = .067).</span></span><span class="eval-disclosure-control"><span class="eval-when-closed" data-zh="查看全部">View all</span><span class="eval-when-open" data-zh="收起">View less</span><span class="eval-chevron" aria-hidden="true"></span></span></summary><div class="eval-disclosure-body"><div class="table-container results-table eval-table"><table class="table is-fullwidth is-hoverable" aria-label="Creativity support index" data-zh-aria-label="创造力支持指标"><thead><tr><th scope="col"><span data-zh="评估指标">Measure</span></th><th scope="col"><span data-zh="基线系统">Baseline</span><small><span data-zh="均值 / SD">Mean / SD</span></small></th><th scope="col">DesignerlyLoop<small><span data-zh="均值 / SD">Mean / SD</span></small></th><th scope="col"><span data-zh="p 值">p-value</span><small><span data-zh="检验统计量">Test statistic</span></small></th></tr></thead><tbody><tr class="eval-significant"><th scope="row"><span data-zh="CSI 总分">Reported CSI total</span></th><td>78.7<small>17.9</small></td><td><b>95.2</b><small>12.4</small></td><td>&lt; .001<small>t = 4.54</small></td></tr><tr class="eval-significant"><th scope="row"><span data-zh="协作支持">Collaboration</span></th><td>13.0<small>3.46</small></td><td><b>16.1</b><small>2.07</small></td><td>.001<small>t = 3.78</small></td></tr><tr class="eval-significant"><th scope="row"><span data-zh="愉悦感">Enjoyment</span></th><td>12.7<small>4.54</small></td><td><b>16.4</b><small>2.63</small></td><td>&lt; .001<small>V = 164</small></td></tr><tr class="eval-significant"><th scope="row"><span data-zh="探索性">Exploration</span></th><td>14.0<small>3.69</small></td><td><b>17.4</b><small>2.11</small></td><td>&lt; .001<small>t = 4.25</small></td></tr><tr class="eval-significant"><th scope="row"><span data-zh="表达能力">Expressiveness</span></th><td>13.5<small>3.24</small></td><td><b>16.2</b><small>2.32</small></td><td>&lt; .001<small>t = 4.70</small></td></tr><tr class="eval-significant"><th scope="row"><span data-zh="沉浸感">Immersion</span></th><td>11.0<small>4.58</small></td><td><b>12.9</b><small>4.48</small></td><td>.016<small>t = 2.65</small></td></tr><tr class="eval-nonsignificant"><th scope="row"><span data-zh="投入值得程度">Worth the effort</span></th><td>14.4<small>3.33</small></td><td><b>16.2</b><small>1.96</small></td><td>.067<small><span data-zh="不显著">n.s.</span></small><small>V = 116</small></td></tr></tbody></table></div></div></details></section>
+<section class="eval-group-panel" aria-labelledby="eval-4-heading"><h3 id="eval-4-heading" class="title is-5 eval-section-title"><span data-zh="4. 访谈发现">4. What participants reported</span></h3>
+<dl class="eval-key-rows"><div><dt><span data-zh="意图连续性">Continuity</span></dt><dd><span data-zh="回到早期决策，无需反复重建上下文。">Revisit decisions without repeatedly rebuilding context.</span></dd></div><div><dt><span data-zh="探索与深化">Exploration &amp; refinement</span></dt><dd><span data-zh="探索备选方案，深入完善有潜力的方向。">Explore alternatives and refine promising directions in depth.</span></dd></div><div><dt><span data-zh="自主判断与信任">Judgment &amp; trust</span></dt><dd><span data-zh="逐一判断 AI 建议，自主选择有价值的结果。">Evaluate and selectively retain AI suggestions.</span></dd></div></dl>
+<details class="eval-disclosure" id="eval-4-details"><summary><span class="eval-disclosure-note"><span data-zh="来自实验后的访谈与定性分析。">From post-study interviews and qualitative analysis.</span></span><span class="eval-disclosure-control"><span class="eval-when-closed" data-zh="查看全部">View all</span><span class="eval-when-open" data-zh="收起">View less</span><span class="eval-chevron" aria-hidden="true"></span></span></summary><div class="eval-disclosure-body"><div class="eval-findings">
+<div><h4><span data-zh="保持设计意图的连续性">Continuity of design intent</span></h4><p><span data-zh="参与者能够回到早期决策并重新组织分支，不必依靠反复输入提示重建整个设计思路。">Participants returned to earlier decisions and reorganized branches instead of reconstructing the project through repeated prompts.</span></p></div>
+<div><h4><span data-zh="兼顾探索与深化">Exploration and refinement</span></h4><p><span data-zh="嵌套画布帮助参与者在不同细节层次之间开展探索、比较候选想法，并在确定方向前深入完善方案。">The nested canvas supported different levels of detail, comparison of candidate ideas, and further refinement before choosing a direction.</span></p></div>
+<div><h4><span data-zh="自主判断与信任">Judgment and trust</span></h4><p><span data-zh="参与者能够逐一判断 AI 建议、修改局部内容并自主决定保留哪些结果，而不是整体接受生成结果。">Participants could evaluate individual AI suggestions, revise them and choose what to retain rather than accept the entire generation.</span></p></div>
+</div></div></details></section>
+<p class="eval-note"><span data-zh="各表上方为均值，下方为标准差（SD）。SUS 采用 0–100 评分；人机交互与 CSI 表中的分数为附录 C 报告的汇总评分，并非百分比或单题李克特评分。t 为配对 t 检验统计量，V 为 Wilcoxon 符号秩检验统计量；不显著表示 p ≥ .05。附录 C 提供数据时，以其表格中的 p 值为准。">Tables show means with SD (standard deviation) beneath. SUS is on its 0–100 scale; human–AI interaction and CSI values are the aggregated scores reported in Appendix C, not percentages or single-item Likert ratings. t = paired t-test; V = Wilcoxon signed-rank statistic; n.s. = p ≥ .05. All p-values follow Appendix C tables where available.</span></p>
+<div class="eval-limitations">
+<h4><span data-zh="研究范围与局限">Scope and limitations</span></h4>
+<p><span data-zh="实验聚焦于短时、早期概念设计任务。集成式基线减少了工具切换的干扰，但不等同于真实的多工具协同工作流。认知负荷差异不显著，并不意味着长期使用没有额外交互成本，仍需在更长周期的专业场景中验证。上述结果均针对 DIS 2026 科研原型，而非后续 Agent 版本。">The experiment addressed short, early-stage conceptual design activities. The integrated baseline controls interface switching overhead but is not equivalent to real-world multi-tool workflows. Non-significant cognitive-load differences do not rule out sustained interaction friction; longer-term professional evaluation remains needed. These findings concern the DIS 2026 research prototype, not the later Agent release.</span></p>
+</div>
+<p class="figure-caption"><span data-zh="数据来源：">Source: </span><a href="https://arxiv.org/html/2511.15331v2#S6" target="_blank" rel="noopener"><span data-zh="论文第 5–7 节及附录 C 表 5–9">Sections 5–7 and Appendix C, Tables 5–9</span></a> · <a href="https://doi.org/10.1145/3800645.3812885" target="_blank" rel="noopener">ACM DIS 2026</a>.</p>
+
+</div>
+  </div>
+</section>
+
+<section class="section" id="get-started">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered"><span data-zh="了解 DesignerlyLoop">Explore DesignerlyLoop</span></h2>
+    <div class="content centered-copy has-text-justified">
+      <p><span data-zh="可在本页观看原始科研系统演示、了解 Agent 工程原型的工作流程，并阅读完整论文。工程原型的应用代码和安装包目前暂未公开。">Watch the original research demonstration, explore the illustrative Agent workflow, and read the full paper. The engineering prototype's application code and installation package are not yet publicly available.</span></p>
+      <p class="has-text-centered"><a href="#demo" class="button is-dark is-rounded"><span data-zh="观看演示">Watch demo</span></a> <a href="#agent" class="button is-rounded is-light"><span data-zh="Agent 流程示例">Agent walkthrough</span></a> <a href="https://arxiv.org/abs/2511.15331" class="button is-rounded is-light" target="_blank" rel="noopener"><span data-zh="阅读论文">Read paper</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <div class="bibtex-header"><h2 class="title">BibTeX</h2><button id="copy-citation" class="button is-small" type="button"><span data-zh="复制">Copy</span></button></div>
+    <pre><code id="bibtex">@inproceedings{wang2026designerlyloop,
+  title     = {DesignerlyLoop: Forming Design Intent through
+               Curated Reasoning for Human-LLM Alignment},
+  author    = {Wang, Anqi and Li, Zhengyi and Tong, Xin and Hui, Pan},
+  booktitle = {Proceedings of the 2026 ACM Designing Interactive
+               Systems Conference},
+  year      = {2026},
+  doi       = {10.1145/3800645.3812885}
+}</code></pre>
+    <span id="copy-feedback" class="figure-caption" role="status"></span>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content has-text-centered">
+          <p><span data-zh="本项目主页改编自 ">This project page is adapted from the </span><a href="https://nerfies.github.io/" target="_blank" rel="noopener">Nerfies</a> <a href="https://github.com/nerfies/nerfies.github.io" target="_blank" rel="noopener"><span data-zh="项目网页模板">website template</span></a><span data-zh="（CC BY-SA 4.0），网页界面和内容已针对 DesignerlyLoop 进行调整。"> (CC BY-SA 4.0), with the interface and content adapted for DesignerlyLoop.</span></p>
+          <p><span data-zh="网页模板许可证：">Site-template license: </span><a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a><span data-zh="。研究媒体资料、论文与应用代码的权利归属另行适用。">. Research media, paper and application code have separate rights.</span></p>
+          <p><span data-zh="科研示意图来源：">Research figures: </span><a href="https://arxiv.org/abs/2511.15331" target="_blank" rel="noopener"><span data-zh="作者公开预印本">authors’ public preprint</span></a> (CC BY 4.0). <span data-zh="演示录屏已由作者公开发布。">The recorded demonstration is hosted on the author’s academic site.</span></p>
+          <p><a href="https://arrowanneee.github.io/" target="_blank" rel="noopener"><span data-zh="王安芑的学术主页">Anqi Wang's academic homepage</span></a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

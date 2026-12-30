@@ -1,0 +1,18 @@
+# Website template attribution and license
+
+The project-page HTML layout, template stylesheet, and adapted site-specific
+presentation code are based on the Nerfies website by Keunhong Park and
+co-authors, https://nerfies.github.io/ and
+https://github.com/nerfies/nerfies.github.io. The original website licenses
+its template as Creative Commons Attribution-ShareAlike 4.0 International
+(CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/legalcode .
+
+The adaptation changes title, author metadata, content, images, layout
+details and interactions, and removes tracking and original demonstration media.
+The adapted template code is offered under the same CC BY-SA 4.0 terms.
+Bulma v0.9.1 is MIT-licensed; its upstream notice is retained in the vendored
+stylesheet and `assets/css/BULMA-LICENSE.txt`. No license to redistribute the
+DesignerlyLoop application code or research media is granted here; these are
+separate from the website template and still require applicable permissions.
+
+Research illustrations are adapted from the authors’ public preprint (CC BY 4.0): https://arxiv.org/abs/2511.15331. The recording remains hosted on the author’s existing public academic website.
