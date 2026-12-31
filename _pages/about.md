@@ -61,7 +61,7 @@ CogInstrument turns a user’s goals, preferences, and constraints into an edita
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CSCW · Minor Revision</div><img src="/images/ParaTutor.jpg" alt="A main agent uses shared state to coordinate tutoring prompts for parents and visual models for children." width="1672" height="941"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CSCW · In Press</div><img src="/images/ParaTutor.jpg" alt="A main agent uses shared state to coordinate tutoring prompts for parents and visual models for children." width="1672" height="941"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **ParaTutor: LLM-Mediated Parent-Child Tutoring through Role-Separated Scaffolding Interface in Real Time**
